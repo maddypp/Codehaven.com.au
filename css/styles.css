@@ -2116,6 +2116,102 @@ a:hover {
   }
 }
 
+/* About: small on purpose -------------------------------------------------- */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  align-items: start;
+  gap: 40px 64px;
+}
+
+.about-copy,
+.about-side {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-copy > p {
+  font-size: 1.125rem;
+  color: var(--muted);
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 18px 28px;
+  margin-top: 6px;
+}
+
+.values > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.values h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.values p {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.quote-card,
+.paperwork {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--white);
+}
+
+.quote-card {
+  gap: 14px;
+  padding: 24px;
+}
+
+.quote-card blockquote {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.3125rem;
+  line-height: 1.4;
+}
+
+.quote-card figcaption {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.paperwork {
+  gap: 12px;
+  padding: 22px 24px;
+}
+
+.paperwork h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1875rem;
+}
+
+.paperwork .check-list {
+  font-size: 1rem;
+}
+
+@media (min-width: 700px) {
+  .quote-card {
+    padding: 28px;
+  }
+
+  .paperwork {
+    padding: 24px 28px;
+  }
+}
+
 
 /* Demo "coming soon" pages ----------------------------------------------- */
 
