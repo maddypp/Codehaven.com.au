@@ -1,0 +1,693 @@
+/* ==========================================================================
+   CodeHaven: site styles
+   --------------------------------------------------------------------------
+   Plain CSS, written phone first. The base rules are for small screens and
+   the min-width media queries add the wider layouts.
+
+   1. Fonts
+   2. Brand colours and sizes
+   3. Base
+   4. Layout helpers
+   5. Buttons, badges and lists
+   6. Header and menu
+   7. Footer
+   8. Page sections, in the order they appear on the page
+   ========================================================================== */
+
+
+/* 1. Fonts ----------------------------------------------------------------
+   Self-hosted, so the site makes no requests to other companies.
+   Latin subset, variable weight. Licences are in fonts/LICENSES.md. */
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../fonts/geist-mono-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* 2. Brand colours and sizes ----------------------------------------------
+   Palette P2 "Harbour Teal + Amber". Amber is for small highlights only,
+   never for body text. */
+
+:root {
+  --deep: #0B2420;          /* text, dark backgrounds */
+  --teal: #0F766E;          /* buttons, links, logo slash on light */
+  --teal-dark: #115E59;     /* hover */
+  --teal-bright: #2DD4BF;   /* slash and highlights on dark */
+  --teal-tint: #CCFBF1;
+  --amber: #F59E0B;         /* prices and badges only */
+  --amber-soft: #FDE68A;
+  --amber-tint: #FFF7E0;
+  --mist: #F4FAF8;          /* soft section bands */
+  --chip: #E6F4F1;
+  --muted: #3F5A55;         /* secondary text */
+  --line: #D3E6E1;          /* card borders */
+  --line-soft: #E3EFEB;     /* band and header borders */
+  --field-line: #7A9690;    /* form field borders, 3:1 on white */
+  --white: #FFFFFF;
+  --footer-text: #B9D3CD;
+  --footer-line: #1D3E38;
+
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --wrap: 1200px;
+  --gutter: 20px;
+  --section-space: 64px;
+  --focus: var(--teal);
+  --header-height: 68px;
+}
+
+@media (min-width: 700px) {
+  :root {
+    --gutter: 32px;
+    --section-space: 80px;
+    --header-height: 81px;
+  }
+}
+
+
+/* 3. Base ------------------------------------------------------------------ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-height) + 16px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  color: var(--deep);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+h1, h2, h3, h4, p, ul, ol, figure, blockquote, fieldset {
+  margin: 0;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--teal);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: var(--teal-dark);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* Dark and teal areas use a lighter focus ring so it stays visible. */
+.on-dark {
+  --focus: var(--teal-bright);
+}
+
+.on-teal {
+  --focus: var(--white);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: var(--deep);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+  color: var(--white);
+  --focus: var(--teal-bright);
+}
+
+/* Motion is decoration only. People who ask their phone or computer for
+   less motion get the finished state straight away. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* 4. Layout helpers ------------------------------------------------------- */
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--section-space);
+}
+
+/* Soft mist band between white sections */
+.band {
+  background: var(--mist);
+  border-block: 1px solid var(--line-soft);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px 48px;
+}
+
+.section-intro {
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.125rem, 1.6rem + 2vw, 3.375rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.section-lead {
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.1875rem);
+  color: var(--muted);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* 5. Buttons, badges and lists -------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1.5px solid transparent;
+  border-radius: 12px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-teal {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.btn-teal:hover {
+  background: var(--teal-dark);
+  color: var(--white);
+}
+
+.btn-line {
+  background: var(--white);
+  border-color: var(--deep);
+  color: var(--deep);
+}
+
+.btn-line:hover {
+  background: var(--mist);
+  color: var(--deep);
+}
+
+.btn-white {
+  background: var(--white);
+  color: var(--deep);
+}
+
+.btn-white:hover {
+  background: var(--teal-tint);
+  color: var(--deep);
+}
+
+.btn-lg {
+  min-height: 52px;
+  font-size: 1.0625rem;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Amber "Demo site" style badge */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--amber-soft);
+  color: var(--deep);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.badge-strong {
+  background: var(--amber);
+  font-weight: 700;
+}
+
+/* Small feature tags under a card */
+.tags {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.tags li {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--chip);
+  color: var(--deep);
+}
+
+/* List with teal tick icons */
+.check-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.check-list li {
+  display: flex;
+  gap: 10px;
+}
+
+.check-list svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+/* Numbered teal circle */
+.num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Founding offer pill */
+.offer {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.offer-pill {
+  align-self: flex-start;
+  padding: 7px 16px 7px 8px;
+  border: 1px solid var(--amber-soft);
+  border-radius: 999px;
+  background: var(--amber-tint);
+}
+
+
+/* 6. Header and menu ------------------------------------------------------ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--white);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.header-inner {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-block: 12px;
+}
+
+.logo {
+  flex: none;
+  margin-right: auto;
+  border-radius: 6px;
+}
+
+.logo img {
+  width: 128px;
+  height: auto;
+}
+
+.header-cta {
+  min-height: 44px;
+  padding: 0 14px;
+  font-size: 0.875rem;
+}
+
+.menu-btn {
+  display: none;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+  color: var(--deep);
+  cursor: pointer;
+}
+
+.menu-btn:hover {
+  border-color: var(--deep);
+}
+
+.menu-btn .icon-close {
+  display: none;
+}
+
+.menu-btn[aria-expanded="true"] .icon-open {
+  display: none;
+}
+
+.menu-btn[aria-expanded="true"] .icon-close {
+  display: block;
+}
+
+.site-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--deep);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--teal);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--teal);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Without JavaScript the links simply wrap onto their own row. */
+.site-nav {
+  order: 3;
+  flex-basis: 100%;
+}
+
+/* With JavaScript, phones get a menu button and a drop-down panel. */
+@media (max-width: 859.98px) {
+  .js .menu-btn {
+    display: inline-flex;
+  }
+
+  .js .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 8px var(--gutter) 20px;
+    background: var(--white);
+    border-bottom: 1px solid var(--line-soft);
+    box-shadow: 0 24px 40px -28px rgba(11, 36, 32, 0.45);
+  }
+
+  .js .site-nav.is-open {
+    display: block;
+  }
+
+  .js .site-nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .js .site-nav li + li {
+    border-top: 1px solid var(--line-soft);
+  }
+
+  .js .site-nav a {
+    display: flex;
+    min-height: 52px;
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 369.98px) {
+  .js .header-cta {
+    display: none;
+  }
+}
+
+@media (min-width: 560px) {
+  .logo img {
+    width: 146px;
+  }
+}
+
+@media (min-width: 860px) {
+  .header-inner {
+    flex-wrap: nowrap;
+    gap: 28px;
+    padding-block: 18px;
+  }
+
+  .logo {
+    margin-right: 0;
+  }
+
+  .logo img {
+    width: 154px;
+  }
+
+  .site-nav {
+    order: 0;
+    flex-basis: auto;
+    margin-inline: auto;
+  }
+
+  .site-nav ul {
+    gap: 30px;
+  }
+
+  .header-cta {
+    padding: 0 22px;
+    font-size: 0.9375rem;
+  }
+}
+
+
+/* 7. Footer --------------------------------------------------------------- */
+
+.site-footer {
+  background: var(--deep);
+  color: var(--footer-text);
+  font-size: 0.9375rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 28px 48px;
+  padding-block: 44px;
+}
+
+.footer-brand {
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-brand img {
+  width: 148px;
+  height: auto;
+}
+
+.footer-col {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-style: normal;
+}
+
+.footer-col a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: var(--white);
+}
+
+.footer-col a:hover {
+  color: var(--teal-tint);
+}
+
+.footer-note {
+  flex-basis: 100%;
+  padding-top: 18px;
+  border-top: 1px solid var(--footer-line);
+}
+
+
+/* 8. Page sections -------------------------------------------------------- */
+
+
+/* Simple text pages (404, privacy) ---------------------------------------- */
+
+.page-intro {
+  padding-block: 48px 32px;
+}
+
+.page-intro h1 {
+  max-width: 14em;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.25rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.page-intro p {
+  max-width: 36em;
+  margin-top: 16px;
+  font-size: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
+  color: var(--muted);
+}
+
+.page-intro .btn-row {
+  margin-top: 28px;
+}
+

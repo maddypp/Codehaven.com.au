@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style guide | CodeHaven</title>
+  <meta name="description" content="Shared colours, type and buttons for the CodeHaven website.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/brand/codehaven-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Styles for this page only */
+    .sg { padding-block: 40px var(--section-space); }
+    .sg-inner { display: flex; flex-direction: column; gap: 48px; }
+    .sg-block { display: flex; flex-direction: column; gap: 18px; }
+    .sg-block > h2 { font-family: var(--font-display); font-weight: 700; font-size: 1.75rem; letter-spacing: -0.02em; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+    .sg-swatches { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 14px; }
+    .sg-swatches li { display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid var(--line); border-radius: 14px; font-size: 0.9375rem; }
+    .sg-swatches span { height: 64px; margin-bottom: 8px; border-radius: 8px; border: 1px solid rgba(11, 36, 32, 0.08); }
+    .sg-swatches small { color: var(--muted); }
+    .sg code { font-family: var(--font-mono); font-size: 0.875rem; }
+    .sg-type { display: flex; flex-direction: column; gap: 18px; }
+    .sg-type small { display: block; margin-top: 4px; font-family: var(--font-mono); font-size: 0.8125rem; color: var(--muted); }
+    .sg-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .sg-dark { padding: 24px; border-radius: 18px; background: var(--teal); }
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html"><img src="assets/brand/codehaven-logo.svg" alt="CodeHaven" width="154" height="29"></a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#work">Our work</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#process">How it works</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-teal header-cta" href="contact.html">Get a free mockup</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="sg" aria-labelledby="sg-title">
+      <div class="wrap sg-inner">
+        <div class="section-intro">
+          <h1 class="section-title" id="sg-title">Style guide</h1>
+          <p class="section-lead">The colours, type and buttons every page shares. This page isn't linked from the site and Google is asked not to list it.</p>
+        </div>
+
+        <div class="sg-block">
+          <h2>Colours</h2>
+          <ul class="sg-swatches">
+          <li><span style="background: #0B2420"></span><b>Deep sea</b><code>#0B2420</code><small>Text and dark backgrounds</small></li>
+          <li><span style="background: #0F766E"></span><b>Teal</b><code>#0F766E</code><small>Buttons, links, logo slash on light</small></li>
+          <li><span style="background: #2DD4BF"></span><b>Bright teal</b><code>#2DD4BF</code><small>Slash and highlights on dark</small></li>
+          <li><span style="background: #F59E0B"></span><b>Amber</b><code>#F59E0B</code><small>Small highlights only, never body text</small></li>
+          <li><span style="background: #F4FAF8"></span><b>Mist</b><code>#F4FAF8</code><small>Soft section bands</small></li>
+          <li><span style="background: #3F5A55"></span><b>Muted text</b><code>#3F5A55</code><small>Secondary text, 7.5:1 on white</small></li>
+          <li><span style="background: #D3E6E1"></span><b>Border</b><code>#D3E6E1</code><small>Card borders</small></li>
+          <li><span style="background: #CCFBF1"></span><b>Teal tint</b><code>#CCFBF1</code><small>Soft teal backgrounds</small></li>
+          <li><span style="background: #FDE68A"></span><b>Amber chip</b><code>#FDE68A</code><small>Badges, with deep sea text</small></li>
+          <li><span style="background: #7A9690"></span><b>Field border</b><code>#7A9690</code><small>Form fields, 3:1 on white</small></li>
+          </ul>
+        </div>
+
+        <div class="sg-block">
+          <h2>Type</h2>
+          <div class="sg-type">
+            <p class="hero-title" style="font-size: clamp(2.875rem, 1.2rem + 5.4vw, 5.75rem)">Websites for the shop down the road.<small>Space Grotesk 700, page headline</small></p>
+            <p class="section-title">Simple, fixed prices<small>Space Grotesk 700, section heading</small></p>
+            <p class="section-lead">Agreed in writing before we start. Pay 50% up front and the rest when your site goes live.<small>Geist, intro text</small></p>
+            <p>CodeHaven is a small Sydney studio that designs and codes custom websites for salons, cafés and local shops.<small>Geist 17px, body text</small></p>
+            <p><code>&lt;h1&gt;Hair that feels like you.&lt;/h1&gt;</code><small>Geist Mono, code</small></p>
+          </div>
+        </div>
+
+        <div class="sg-block">
+          <h2>Buttons and links</h2>
+          <div class="sg-row">
+            <a class="btn btn-teal" href="#sg-title">Get a free mockup</a>
+            <a class="btn btn-line" href="#sg-title">See our work</a>
+            <a href="#sg-title">A text link</a>
+          </div>
+          <div class="sg-dark on-teal sg-row">
+            <a class="btn btn-white" href="#sg-title">Button on teal</a>
+          </div>
+          <p class="section-lead">Press Tab to see the focus ring on each one.</p>
+        </div>
+
+        <div class="sg-block">
+          <h2>Badges, tags and lists</h2>
+          <div class="sg-row">
+            <span class="badge">Demo site</span>
+            <span class="badge badge-strong">$100 off</span>
+            <p class="offer offer-pill"><span class="badge badge-strong">$100 off</span>Founding offer for our first 5 clients</p>
+          </div>
+          <ul class="tags"><li>Online booking</li><li>Service menu and prices</li><li>Google reviews</li></ul>
+          <ul class="check-list">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A written agreement for every project</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your domain registered in your name</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/brand/codehaven-logo-white.svg" alt="CodeHaven" width="148" height="28">
+        <p>Custom websites for Sydney's local businesses.</p>
+      </div>
+      <address class="footer-col">
+        <a href="mailto:hello@codehaven.com.au">hello@codehaven.com.au</a>
+        <!-- Placeholder: put your real number in the link and the text -->
+        <a href="tel:[YOUR-PHONE-NUMBER]">[Your phone number]</a>
+        <span>Weekdays after 4 pm and Saturdays</span>
+      </address>
+      <nav aria-label="Footer">
+        <ul class="footer-col">
+          <li><a href="index.html#work">Our work</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-note">ABN [00 000 000 000]. Based in [your suburb], Sydney.</p>
+    </div>
+  </footer>
+</body>
+</html>
