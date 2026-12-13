@@ -21,6 +21,7 @@ It's plain HTML, CSS and JavaScript. There are no frameworks, no build step and 
 | `assets/brand/` | The Code/Haven logo (dark and white) and the icon |
 | `assets/` | The phone home-screen icon and the image shown when a link is shared |
 | `favicon.ico`, `robots.txt`, `sitemap.xml` | Browser tab icon and files for search engines |
+| `.nojekyll` | Tells GitHub Pages to publish the files exactly as they are, with no build step |
 
 ## Preview it
 
@@ -55,6 +56,38 @@ The form is sent by [Web3Forms](https://web3forms.com). The free plan covers 250
 3. Send yourself a test message from the live site.
 
 The key is meant to sit in the page: it can only send messages to your inbox. Until the key is added, the form shows a polite error with your email address instead of sending.
+
+## Going live on GitHub Pages
+
+The site is published from the `main` branch with GitHub Pages, at codehaven.com.au. On a free GitHub account, Pages only publishes public repositories, so this repository has to be public. Nothing in it is secret: the Web3Forms key is made to sit in the page.
+
+Merge the pull requests first, then:
+
+1. **Make the repository public:** Settings > General, then at the bottom under Danger Zone, **Change visibility** to Public.
+2. **Turn on Pages:** Settings > Pages. Under "Build and deployment", set Source to **Deploy from a branch**, pick `main` and `/ (root)`, and click **Save**. After a minute or two the site shows at https://maddypp.github.io/codehaven-website/.
+3. **Add the domain on GitHub before touching DNS:** still in Settings > Pages, type `codehaven.com.au` under **Custom domain** and click **Save**. GitHub adds a `CNAME` file to `main` for you.
+4. **Verify the domain (recommended):** click your profile picture > Settings > Pages > **Add a domain**, enter `codehaven.com.au`, and add the TXT record GitHub shows you at your domain registrar. Once it has had time to spread, click **Verify**. Keep that TXT record afterwards. This stops anyone else on GitHub from publishing on your domain.
+5. **Point the domain at GitHub:** in your registrar's DNS settings for codehaven.com.au, remove any parking or default website records for `@` and `www`. Keep any MX and TXT records you use for email. Then add these:
+
+   | Type | Name | Value |
+   | --- | --- | --- |
+   | A | @ | 185.199.108.153 |
+   | A | @ | 185.199.109.153 |
+   | A | @ | 185.199.110.153 |
+   | A | @ | 185.199.111.153 |
+   | AAAA | @ | 2606:50c0:8000::153 |
+   | AAAA | @ | 2606:50c0:8001::153 |
+   | AAAA | @ | 2606:50c0:8002::153 |
+   | AAAA | @ | 2606:50c0:8003::153 |
+   | CNAME | www | maddypp.github.io |
+
+   Don't add a wildcard (`*`) record. It would let someone else take over parts of your domain.
+6. **Turn on HTTPS:** DNS changes can take up to 24 hours. When Settings > Pages shows the DNS check passed, tick **Enforce HTTPS**.
+7. Open https://codehaven.com.au and https://www.codehaven.com.au on your phone and check both load the site.
+
+After that, every pull request you merge into `main` goes live within a few minutes. GitHub's limits are far above what this site needs: up to 1 GB per site and about 100 GB of visits a month.
+
+GitHub's own guides: [publishing from a branch](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [custom domains](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) and [verifying a domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages).
 
 ## Checks before each change goes live
 
