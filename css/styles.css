@@ -1440,6 +1440,82 @@ a:hover {
   }
 }
 
+/* How we use AI ----------------------------------------------------------- */
+
+.ai {
+  padding-block: 48px;
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  align-items: center;
+  gap: 28px 64px;
+}
+
+.ai-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.875rem, 1.5rem + 1.4vw, 2.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.ai-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ai-copy p {
+  font-size: 1.125rem;
+  color: var(--muted);
+}
+
+.ai-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 18px 28px;
+  padding: 22px 22px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--white);
+}
+
+.ai-box h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.ai-box > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-box ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 1rem;
+}
+
+.ai-plain {
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+@media (min-width: 700px) {
+  .ai {
+    padding-block: 56px;
+  }
+
+  .ai-box {
+    padding: 24px 26px;
+  }
+}
+
 
 /* Demo "coming soon" pages ----------------------------------------------- */
 
