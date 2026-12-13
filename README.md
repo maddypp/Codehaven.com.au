@@ -35,9 +35,10 @@ Then open http://localhost:8000.
 
 Search the project for `[` to find every one.
 
-- **ABN:** `[00 000 000 000]` in the footer of every page
+- **ABN:** `[00 000 000 000]` in the About section and in the footer of every page
 - **Phone number:** `[Your phone number]`, and `tel:[YOUR-PHONE-NUMBER]` in the links next to it. Use the international format in links, for example `tel:+61412345678`.
 - **Suburb:** `[your suburb]` in the footer of every page
+- **Client testimonial:** the quote, `[Owner's name]`, `[Salon name]` and `[Suburb]` in the About section. Ask your client before you use their words.
 
 The founding offer appears twice on the homepage (hero and pricing). Delete both lines, marked with a comment, after your first 5 clients.
 
