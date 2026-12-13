@@ -2212,6 +2212,100 @@ a:hover {
   }
 }
 
+/* Questions (FAQ) ----------------------------------------------------------- */
+
+.faq-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 32px 64px;
+}
+
+.faq-intro {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-intro p {
+  font-size: 1.0625rem;
+  color: var(--muted);
+}
+
+.faq-intro .btn {
+  align-self: flex-start;
+}
+
+.faq-list {
+  flex: 2.3 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-list details {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+}
+
+.faq-list details[open] {
+  border-color: var(--teal);
+}
+
+.faq-list summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  padding: 14px 18px;
+  border-radius: 13px;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary:hover {
+  color: var(--teal);
+}
+
+.faq-plus {
+  flex: none;
+  color: var(--teal);
+  font-size: 1.5rem;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.faq-list details[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
+.faq-list details p {
+  padding: 0 18px 18px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+@media (min-width: 700px) {
+  .faq-list summary {
+    padding: 16px 20px;
+  }
+
+  .faq-list details p {
+    padding: 0 20px 18px;
+  }
+}
+
 
 /* Demo "coming soon" pages ----------------------------------------------- */
 
