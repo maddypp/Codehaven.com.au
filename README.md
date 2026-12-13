@@ -64,7 +64,7 @@ The site is published from the `main` branch with GitHub Pages, at codehaven.com
 Merge the pull requests first, then:
 
 1. **Make the repository public:** Settings > General, then at the bottom under Danger Zone, **Change visibility** to Public.
-2. **Turn on Pages:** Settings > Pages. Under "Build and deployment", set Source to **Deploy from a branch**, pick `main` and `/ (root)`, and click **Save**. After a minute or two the site shows at https://maddypp.github.io/codehaven-website/.
+2. **Turn on Pages:** Settings > Pages. Under "Build and deployment", set Source to **Deploy from a branch**, pick `main` and `/ (root)`, and click **Save**. After a minute or two the site shows at https://maddypp.github.io/codehaven.com.au/.
 3. **Add the domain on GitHub before touching DNS:** still in Settings > Pages, type `codehaven.com.au` under **Custom domain** and click **Save**. GitHub adds a `CNAME` file to `main` for you.
 4. **Verify the domain (recommended):** click your profile picture > Settings > Pages > **Add a domain**, enter `codehaven.com.au`, and add the TXT record GitHub shows you at your domain registrar. Once it has had time to spread, click **Verify**. Keep that TXT record afterwards. This stops anyone else on GitHub from publishing on your domain.
 5. **Point the domain at GitHub:** in your registrar's DNS settings for codehaven.com.au, remove any parking or default website records for `@` and `www`. Keep any MX and TXT records you use for email. Then add these:
