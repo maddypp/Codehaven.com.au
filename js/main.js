@@ -1,0 +1,58 @@
+/* CodeHaven site scripts.
+   Plain JavaScript, no libraries. Everything here is an extra: the pages
+   still work and read fine if this file fails to load. */
+
+(function () {
+  'use strict';
+
+  /* Phone menu ------------------------------------------------------------
+     Below 860px wide the main links fold into a drop-down panel behind the
+     menu button. */
+  const header = document.querySelector('.site-header');
+  const menuButton = document.querySelector('.menu-btn');
+  const nav = document.getElementById('site-nav');
+
+  if (header && menuButton && nav) {
+    const phoneWidth = window.matchMedia('(max-width: 859.98px)');
+
+    const isOpen = () => menuButton.getAttribute('aria-expanded') === 'true';
+
+    const setMenu = (open, options = {}) => {
+      menuButton.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('is-open', open);
+      if (open) {
+        const firstLink = nav.querySelector('a');
+        if (firstLink) firstLink.focus();
+      } else if (options.returnFocus) {
+        menuButton.focus();
+      }
+    };
+
+    menuButton.addEventListener('click', () => setMenu(!isOpen()));
+
+    // Close after picking a link, so the page is visible again.
+    nav.addEventListener('click', (event) => {
+      if (event.target.closest('a') && isOpen()) setMenu(false);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && isOpen()) setMenu(false, { returnFocus: true });
+    });
+
+    // Close when tapping or tabbing anywhere outside the header.
+    document.addEventListener('click', (event) => {
+      if (isOpen() && !header.contains(event.target)) setMenu(false);
+    });
+
+    header.addEventListener('focusout', (event) => {
+      if (isOpen() && event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+    });
+
+    // Reset when the screen gets wide enough for the full menu.
+    phoneWidth.addEventListener('change', (event) => {
+      if (!event.matches) setMenu(false);
+    });
+  }
+
+
+})();
