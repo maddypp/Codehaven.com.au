@@ -54,5 +54,15 @@
     });
   }
 
+  /* Pause button for moving demo headlines ------------------------------- */
+  document.querySelectorAll('.motion-btn').forEach((button) => {
+    const preview = button.parentElement;
+
+    button.addEventListener('click', () => {
+      const paused = button.getAttribute('aria-pressed') !== 'true';
+      button.setAttribute('aria-pressed', String(paused));
+      preview.classList.toggle('is-paused', paused);
+    });
+  });
 
 })();

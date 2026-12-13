@@ -9,10 +9,11 @@ It's plain HTML, CSS and JavaScript. There are no frameworks, no build step and 
 | Path | What it is |
 | --- | --- |
 | `index.html` | Homepage |
+| `demos/*/index.html` | "Coming soon" pages for the four demo sites. Each full demo will replace its page at the same address. |
 | `404.html` | "Page not found", shown for any address that doesn't exist |
 | `styleguide.html` | The shared colours, type and buttons on one page. Not linked from the site, and Google is asked not to list it. |
 | `css/styles.css` | All the styles, written phone first and in page order |
-| `js/main.js` | Small extras: the phone menu |
+| `js/main.js` | Small extras: the phone menu, the pause button on moving demos |
 | `fonts/` | Space Grotesk, Geist and Geist Mono, hosted with the site. Licences are in `fonts/LICENSES.md`. |
 | `assets/brand/` | The Code/Haven logo (dark and white) and the icon |
 | `assets/` | The phone home-screen icon and the image shown when a link is shared |
