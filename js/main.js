@@ -54,5 +54,46 @@
     });
   }
 
+  /* Pause button for moving demo headlines ------------------------------- */
+  document.querySelectorAll('.motion-btn').forEach((button) => {
+    const preview = button.parentElement;
 
+    button.addEventListener('click', () => {
+      const paused = button.getAttribute('aria-pressed') !== 'true';
+      button.setAttribute('aria-pressed', String(paused));
+      preview.classList.toggle('is-paused', paused);
+    });
+  });
+
+  /* Care plans: monthly or yearly prices ---------------------------------
+     Each price has its monthly and yearly text in data attributes. */
+  const billing = document.querySelector('[data-billing]');
+
+  if (billing) {
+    const options = billing.querySelectorAll('[data-period]');
+    const status = document.querySelector('[data-billing-status]');
+
+    billing.hidden = false;
+
+    billing.addEventListener('click', (event) => {
+      const choice = event.target.closest('[data-period]');
+      if (!choice) return;
+
+      const period = choice.dataset.period;
+
+      options.forEach((option) => {
+        option.setAttribute('aria-pressed', String(option === choice));
+      });
+
+      document.querySelectorAll('[data-monthly][data-yearly]').forEach((el) => {
+        el.textContent = el.dataset[period];
+      });
+
+      if (status) {
+        status.textContent = period === 'yearly'
+          ? 'Showing yearly prices, with 2 months free.'
+          : 'Showing monthly prices.';
+      }
+    });
+  }
 })();
