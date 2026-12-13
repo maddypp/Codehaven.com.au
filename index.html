@@ -72,13 +72,62 @@
   </header>
 
   <main id="main">
-    <section class="section" aria-labelledby="soon-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <h1 class="section-title" id="soon-title">The new CodeHaven homepage is on its way</h1>
-          <p class="section-lead">This first step sets up the header, footer, colours and fonts that every page shares. Each homepage section arrives in its own pull request. For now, see the <a href="styleguide.html">style guide</a>.</p>
+    <!-- Hero ============================================================ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <h1 class="hero-title" id="hero-title">Websites for the shop down the road.</h1>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-lead">CodeHaven is a small Sydney studio that designs and codes custom websites for salons, cafés and local shops. Fixed prices from $299, a real person you can call, and a website you own.</p>
+            <div class="btn-row">
+              <a class="btn btn-teal" href="contact.html">Get a free mockup</a>
+              <a class="btn btn-line" href="#work">See our work</a>
+            </div>
+            <!-- Founding offer: delete this line after your first 5 clients -->
+            <p class="offer offer-pill"><span class="badge badge-strong">$100 off</span>Founding offer for our first 5 clients</p>
+          </div>
+
+          <figure class="hero-figure">
+            <div class="reveal">
+              <div class="reveal-stage" aria-hidden="true">
+                <div class="rv-code">
+                  <div><span class="n">1  </span><span class="t">&lt;header</span> <span class="a">class</span>=<span class="s">"site-header"</span><span class="t">&gt;</span></div>
+                  <div><span class="n">2  </span>  <span class="t">&lt;a</span> <span class="a">class</span>=<span class="s">"logo"</span><span class="t">&gt;</span>Bloom Street<span class="t">&lt;/a&gt;</span></div>
+                  <div><span class="n">3  </span>  <span class="t">&lt;a</span> <span class="a">href</span>=<span class="s">"#book"</span><span class="t">&gt;</span>Book now<span class="t">&lt;/a&gt;</span></div>
+                  <div><span class="n">4  </span><span class="t">&lt;/header&gt;</span></div>
+                  <div><span class="n">5  </span><span class="t">&lt;section</span> <span class="a">class</span>=<span class="s">"hero"</span><span class="t">&gt;</span></div>
+                  <div><span class="n">6  </span>  <span class="t">&lt;h1&gt;</span>Hair that feels like you.<span class="t">&lt;/h1&gt;</span></div>
+                  <div><span class="n">7  </span>  <span class="t">&lt;p&gt;</span>Cuts, colour and styling.<span class="t">&lt;/p&gt;</span></div>
+                  <div><span class="n">8  </span>  <span class="t">&lt;a</span> <span class="a">class</span>=<span class="s">"btn"</span><span class="t">&gt;</span>Book online<span class="t">&lt;/a&gt;</span></div>
+                  <div><span class="n">9  </span><span class="t">&lt;/section&gt;</span></div>
+                  <div><span class="n">10 </span><span class="t">&lt;ul</span> <span class="a">class</span>=<span class="s">"services"</span><span class="t">&gt;</span></div>
+                  <div><span class="n">11 </span>  <span class="t">&lt;li&gt;</span>Cut and style <span class="t">&lt;b&gt;</span>$75<span class="t">&lt;/b&gt;</span></div>
+                  <div><span class="n">12 </span>  <span class="t">&lt;li&gt;</span>Full colour <span class="t">&lt;b&gt;</span>$140<span class="t">&lt;/b&gt;</span></div>
+                  <div><span class="n">13 </span><span class="t">&lt;/ul&gt;</span></div>
+                </div>
+                <div class="rv-site">
+                  <div class="rv-bar"><span class="rv-url">bloomstreethair.com.au</span><span class="rv-demo">Demo site</span></div>
+                  <div class="rv-nav"><span class="rv-logo">Bloom Street</span><span class="rv-book">Book now</span></div>
+                  <div class="rv-hero"><span class="rv-h">Hair that feels like you.</span><span class="rv-sub">Cuts, colour and styling.</span><span class="rv-cta">Book online</span></div>
+                  <div class="rv-prices"><span><span>Cut and style</span><b>$75</b></span><span><span>Full colour</span><b>$140</b></span></div>
+                  <div class="rv-reviews"><span class="rv-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>Reviews from Google</div>
+                </div>
+                <div class="rv-slash"></div>
+              </div>
+            </div>
+            <figcaption>Every CodeHaven site starts as hand-written code. This is a salon demo we built.</figcaption>
+          </figure>
         </div>
       </div>
+    </section>
+
+    <section class="promises band" aria-label="Our promises">
+      <ul class="wrap">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4 10 20"/><path d="M7 8l-4 4 4 4"/><path d="M17 8l4 4-4 4"/></svg>Custom made, no templates</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>Fixed prices, agreed in writing</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3"/></svg>Your domain, in your name</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Talk to the developer directly</li>
+      </ul>
     </section>
   </main>
 

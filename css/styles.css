@@ -664,6 +664,293 @@ a:hover {
 
 /* 8. Page sections -------------------------------------------------------- */
 
+/* Hero -------------------------------------------------------------------- */
+
+.hero {
+  padding-block: 40px 56px;
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.hero-title {
+  max-width: 11.5em;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.875rem, 1.2rem + 5.4vw, 5.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  align-items: center;
+  gap: 40px 56px;
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-lead {
+  max-width: 29em;
+  font-size: clamp(1.1875rem, 1.05rem + 0.6vw, 1.3125rem);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.hero-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hero-figure figcaption {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+@media (min-width: 700px) {
+  .hero {
+    padding-block: 56px 72px;
+  }
+
+  .hero-inner {
+    gap: 40px;
+  }
+
+  .hero-copy {
+    gap: 28px;
+  }
+}
+
+/* Code-to-site reveal. Everything inside scales with the box (cqw units),
+   so it looks the same on a phone and a desktop. */
+.reveal {
+  container-type: inline-size;
+  width: 100%;
+}
+
+.reveal-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 560 / 460;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--deep);
+  box-shadow: 0 40px 70px -40px rgba(11, 36, 32, 0.55);
+}
+
+.rv-code {
+  position: absolute;
+  inset: 0;
+  padding: 5cqw 4cqw;
+  font-family: var(--font-mono);
+  font-size: 2.3cqw;
+  line-height: 1.85;
+  color: #E6F2EF;
+}
+
+.rv-code > div {
+  white-space: pre;
+}
+
+.rv-code .n { color: #6F9A91; }
+.rv-code .t { color: var(--teal-bright); }
+.rv-code .a { color: var(--amber); }
+.rv-code .s { color: var(--amber-soft); }
+
+.rv-site {
+  position: absolute;
+  inset: 0;
+  background: var(--white);
+  clip-path: polygon(62.5% 0, 100% 0, 100% 100%, 37.5% 100%);
+  animation: rv-reveal 1.6s cubic-bezier(0.65, 0, 0.35, 1) 0.6s both;
+}
+
+.rv-site > * {
+  position: absolute;
+  right: 3cqw;
+}
+
+.rv-bar {
+  top: 3.2cqw;
+  display: flex;
+  align-items: center;
+  gap: 1.4cqw;
+}
+
+.rv-url {
+  padding: 0.7cqw 2cqw;
+  border-radius: 999px;
+  background: #F1F5F4;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 2.1cqw;
+}
+
+.rv-demo {
+  padding: 0.6cqw 1.6cqw;
+  border-radius: 999px;
+  background: var(--amber-soft);
+  color: var(--deep);
+  font-size: 1.9cqw;
+  font-weight: 600;
+}
+
+.rv-nav {
+  top: 11.5cqw;
+  left: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.rv-logo {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 2.9cqw;
+  color: #5A1F33;
+}
+
+.rv-book {
+  padding: 1cqw 2.4cqw;
+  border-radius: 999px;
+  background: #5A1F33;
+  color: var(--white);
+  font-size: 2.1cqw;
+  font-weight: 600;
+}
+
+.rv-hero {
+  top: 20cqw;
+  left: 47%;
+  height: 37cqw;
+  padding: 4cqw 3.6cqw 4cqw 9cqw;
+  border-radius: 3cqw;
+  background: #FBE9EE;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.8cqw;
+}
+
+.rv-h {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 5cqw;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: #5A1F33;
+}
+
+.rv-sub {
+  font-size: 2.3cqw;
+  color: #6B4A57;
+}
+
+.rv-cta {
+  align-self: flex-start;
+  padding: 1.2cqw 2.6cqw;
+  border-radius: 999px;
+  background: #B83D62;
+  color: var(--white);
+  font-size: 2.1cqw;
+  font-weight: 600;
+}
+
+.rv-prices {
+  top: 61cqw;
+  left: 38%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6cqw;
+}
+
+.rv-prices > span {
+  display: flex;
+  justify-content: space-between;
+  padding: 2cqw 2.4cqw;
+  border: 1px solid #F0DDE3;
+  border-radius: 2cqw;
+  color: #3E2A32;
+  font-size: 2.2cqw;
+}
+
+.rv-reviews {
+  top: 70.5cqw;
+  left: 31%;
+  display: flex;
+  align-items: center;
+  gap: 1.2cqw;
+  color: #3E2A32;
+  font-size: 2.1cqw;
+}
+
+.rv-stars {
+  color: #E0A526;
+  letter-spacing: 0.1em;
+}
+
+/* The slash from the logo, sweeping across to reveal the finished site */
+.rv-slash {
+  position: absolute;
+  top: -6%;
+  left: 50%;
+  width: 1.6cqw;
+  height: 112%;
+  margin-left: -0.8cqw;
+  border-radius: 1cqw;
+  background: var(--teal-bright);
+  transform: rotate(17deg);
+  animation: rv-sweep 1.6s cubic-bezier(0.65, 0, 0.35, 1) 0.6s both;
+}
+
+@keyframes rv-reveal {
+  from { clip-path: polygon(125% 0, 125% 0, 125% 100%, 100% 100%); }
+  to { clip-path: polygon(62.5% 0, 100% 0, 100% 100%, 37.5% 100%); }
+}
+
+@keyframes rv-sweep {
+  from { left: 112.5%; }
+  to { left: 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rv-site,
+  .rv-slash {
+    animation: none;
+  }
+}
+
+/* Promise strip under the hero */
+.promises ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 14px 32px;
+  padding-block: 24px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.promises li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.promises svg {
+  flex: none;
+}
+
 
 /* Simple text pages (404, privacy) ---------------------------------------- */
 
