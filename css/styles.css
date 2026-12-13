@@ -2003,6 +2003,119 @@ a:hover {
   }
 }
 
+/* How it works: timeline -------------------------------------------------- */
+
+.process-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+/* Phones: a vertical timeline */
+.steps {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  column-gap: 18px;
+  padding-bottom: 28px;
+}
+
+.step:last-child {
+  padding-bottom: 0;
+}
+
+.step::before {
+  content: "";
+  position: absolute;
+  top: 56px;
+  bottom: 8px;
+  left: 23px;
+  width: 2px;
+  background: var(--line);
+}
+
+.step:last-child::before {
+  display: none;
+}
+
+.step-num {
+  grid-row: span 2;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--teal);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.step:first-child .step-num {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.step h3 {
+  align-self: center;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.step p {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+/* Wider screens: the timeline runs across */
+@media (min-width: 860px) {
+  .process-inner {
+    gap: 48px;
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .step {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 0;
+  }
+
+  .step::before {
+    top: 23px;
+    bottom: auto;
+    left: 60px;
+    right: -16px;
+    width: auto;
+    height: 2px;
+  }
+
+  .step h3 {
+    align-self: auto;
+    min-height: 0;
+    display: block;
+  }
+}
+
 
 /* Demo "coming soon" pages ----------------------------------------------- */
 
