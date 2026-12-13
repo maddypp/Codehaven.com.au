@@ -1516,6 +1516,248 @@ a:hover {
   }
 }
 
+/* Pricing ------------------------------------------------------------------ */
+
+.pricing-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  align-items: stretch;
+  gap: 20px;
+}
+
+.plan {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--white);
+}
+
+.plan-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 24px;
+  background: var(--chip);
+}
+
+.plan-head h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.375rem;
+}
+
+.plan-business {
+  border: 2px solid var(--teal);
+}
+
+.plan-business .plan-head {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.plan-store .plan-head {
+  background: var(--deep);
+  color: var(--white);
+}
+
+.plan-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 22px 24px 26px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.price-amount {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 3.375rem;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.price-note {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.plan-for {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.plan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-left: 20px;
+  font-size: 1rem;
+}
+
+.plan .btn {
+  margin-top: auto;
+}
+
+/* Care plans with the monthly / yearly switch */
+.care {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--mist);
+}
+
+.care-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 32px;
+}
+
+.care-intro {
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.care-intro h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.care-intro p {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.billing-switch {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+}
+
+.billing-switch[hidden] {
+  display: none;
+}
+
+.seg {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--deep);
+  font-family: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.seg:hover {
+  background: var(--mist);
+}
+
+.seg[aria-pressed="true"] {
+  background: var(--deep);
+  color: var(--white);
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 14px;
+}
+
+.care-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: var(--white);
+}
+
+.care-plan h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1875rem;
+}
+
+.care-price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.care-amount {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: -0.03em;
+}
+
+.care-plan p:last-child,
+.care-per,
+.addons {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+@media (min-width: 700px) {
+  .pricing-inner {
+    gap: 44px;
+  }
+
+  .plans {
+    gap: 24px;
+  }
+
+  .plan-head {
+    padding: 18px 26px;
+  }
+
+  .plan-body {
+    padding: 24px 26px 28px;
+  }
+
+  .care {
+    padding: 30px;
+  }
+
+  .care-intro h3 {
+    font-size: 1.625rem;
+  }
+
+  .care-grid {
+    gap: 16px;
+  }
+}
+
 
 /* Demo "coming soon" pages ----------------------------------------------- */
 
