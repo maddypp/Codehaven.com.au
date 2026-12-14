@@ -499,23 +499,98 @@ a:hover {
 }
 
 .site-nav a {
+  position: relative;
   display: inline-flex;
   align-items: center;
   min-height: 44px;
   color: var(--deep);
   font-weight: 500;
   text-decoration: none;
+  transition: color 0.25s ease;
 }
 
-.site-nav a:hover {
+/* Hover and keyboard focus: the logo's slash slides in before the word
+   and a teal line draws underneath it, from left to right. */
+.site-nav a::before {
+  content: "/";
+  position: absolute;
+  left: -0.75em;
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--teal);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--teal), var(--teal-bright));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
   color: var(--teal);
 }
 
+.site-nav a:hover::before,
+.site-nav a:focus-visible::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* The page you are on keeps its line, without the slash. */
 .site-nav a[aria-current="page"] {
   color: var(--teal);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 6px;
+}
+
+.site-nav a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+/* Header button: a small lift and a soft light sweep on hover. */
+.header-cta {
+  position: relative;
+  overflow: hidden;
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.header-cta::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 40%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .header-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -10px rgba(15, 118, 110, 0.7);
+  }
+
+  .header-cta:hover::after {
+    left: 130%;
+    transition: left 0.7s ease;
+  }
 }
 
 /* Without JavaScript the links simply wrap onto their own row. */
@@ -559,6 +634,28 @@ a:hover {
     display: flex;
     min-height: 52px;
     font-size: 1.125rem;
+    transition: color 0.25s ease, padding-left 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  /* In the phone menu the slash sits inside the row and the word steps
+     right to make room. No underline: the rows already have dividers. */
+  .js .site-nav a::before {
+    left: 0;
+  }
+
+  .js .site-nav a::after {
+    display: none;
+  }
+
+  .js .site-nav a:hover,
+  .js .site-nav a:focus-visible,
+  .js .site-nav a[aria-current="page"] {
+    padding-left: 1em;
+  }
+
+  .js .site-nav a[aria-current="page"]::before {
+    opacity: 1;
+    transform: none;
   }
 }
 
