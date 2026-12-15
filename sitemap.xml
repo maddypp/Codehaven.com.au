@@ -2,11 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://codehaven.com.au/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://codehaven.com.au/web-design-northern-beaches.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://codehaven.com.au/salon-websites.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://codehaven.com.au/contact.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://codehaven.com.au/privacy.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
