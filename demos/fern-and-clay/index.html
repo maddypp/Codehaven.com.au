@@ -1,89 +1,147 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fern & Clay demo, coming soon | CodeHaven</title>
-  <meta name="description" content="A CodeHaven demo shop website. Coming soon.">
-  <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#FFFFFF">
-
-  <link rel="icon" href="../../favicon.ico" sizes="32x32">
-  <link rel="icon" href="../../assets/brand/codehaven-icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-
-  <link rel="preload" href="../../fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../../fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../css/styles.css">
-  <script>document.documentElement.classList.add('js');</script>
-  <script src="../../js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fern &amp; Clay | Demo online shop by CodeHaven</title>
+<meta name="description" content="A demo online shop by CodeHaven: handmade pottery with glaze choices, a cart, shipping options and a test-mode checkout. Fern &amp; Clay is a made-up business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2F6B4F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="shop.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="../../index.html"><img src="../../assets/brand/codehaven-logo.svg" alt="CodeHaven" width="154" height="29"></a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="../../index.html#work">Our work</a></li>
-          <li><a href="../../index.html#pricing">Pricing</a></li>
-          <li><a href="../../index.html#process">How it works</a></li>
-          <li><a href="../../index.html#faq">FAQ</a></li>
-          <li><a href="../../contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="btn btn-teal header-cta" href="../../contact.html">Get a free mockup</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      </button>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mk" id="top">
+  <p style="background:#2F6B4F;color:#FFFFFF;text-align:center;font-size:14px;font-weight:600;padding:10px 20px">Free standard shipping on orders over $150, Australia-wide</p>
+  <header class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px">
+    <a class="logo x" href="#top" aria-label="Fern and Clay, home">fern<span style="color:#2F6B4F">&amp;</span>clay</a>
+    <nav class="nav" aria-label="Main" style="display:flex;gap:30px"><a href="#shop">Shop</a><a href="#shipping">Shipping</a><a href="#care">Care guide</a><a href="#reviews">Reviews</a></nav>
+    <a class="cart-btn" href="#/cart"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg><span class="cart-word">Cart</span><span class="badge" data-cart-count>0</span><span class="sr-only" data-cart-label>, 0 items</span></a>
   </header>
 
-  <main id="main">
-    <section class="soon" aria-labelledby="soon-title">
-      <div class="wrap soon-inner">
-        <span class="badge">Demo site, coming soon</span>
-        <h1 id="soon-title">The Fern &amp; Clay demo is on its way</h1>
-        <p class="soon-lead">We're building an online shop for a pottery studio. You'll be able to add a pot to the cart and try the checkout. It runs in test mode, so nothing is charged. It isn't ready yet, so check back soon.</p>
-        <ul class="check-list" aria-label="What the demo will show">
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Secure card checkout</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Cart and product pages</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Shipping options</li>
-        </ul>
-        <div class="btn-row">
-          <a class="btn btn-teal" href="../../contact.html">Get a free mockup</a>
-          <a class="btn btn-line" href="../../index.html#work">Back to our work</a>
+  <main id="main" tabindex="-1">
+    <div id="home">
+      <section class="wrap" style="padding-top:12px;padding-bottom:96px">
+        <div class="hero-box" style="background:#DCEAF0;border-radius:40px;padding:72px 56px 0;text-align:center;overflow:hidden">
+          <h1 class="x h1" style="font-size:80px;line-height:1;margin:0 auto 22px;max-width:900px">Happy pots for plants and people</h1>
+          <p style="font-size:20px;max-width:560px;margin:0 auto 32px;color:#3D3C44">Handmade planters, mugs and vases in six glazes. Made in Sydney, shipped Australia-wide.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:56px"><a class="btn btn-f" href="#shop">Shop everything</a><a class="btn btn-w" href="#care">Care guide</a></div>
+          <div class="shelf-wrap" aria-hidden="true"><div class="hop hide-sm" style="width:150px"><svg class="pot" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="62" ry="7" fill="rgba(40,30,20,.10)"/>
+<path d="M100 70C96 40 112 22 124 14" stroke="#5E8A55" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="114" cy="30" rx="6" ry="13" transform="rotate(40 114 30)" fill="#7FA56C"/><ellipse cx="96" cy="46" rx="5" ry="11" transform="rotate(-35 96 46)" fill="#5E8A55"/><circle cx="125" cy="13" r="7" fill="#E8B4A0"/><path d="M88 74h24v18c0 10 30 22 30 50 0 22-18 32-42 32s-42-10-42-32c0-28 30-40 30-50z" fill="#C27B5C" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M86 70h28v8H86z" fill="#a76a4f"/><circle cx="84" cy="128" r="2" fill="#784c39" opacity=".55"/><circle cx="110" cy="150" r="1.6" fill="#784c39" opacity=".55"/><circle cx="120" cy="120" r="1.8" fill="#784c39" opacity=".55"/><circle cx="94" cy="160" r="1.5" fill="#784c39" opacity=".55"/>
+</svg></div><div class="hop hide-sm" style="width:180px"><svg class="pot" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="62" ry="7" fill="rgba(40,30,20,.10)"/>
+<path d="M136 88c30 0 30 46 0 46" fill="none" stroke="#2c3744" stroke-width="12" stroke-linecap="round"/><path d="M54 66h84v84a24 24 0 0 1-24 24H78a24 24 0 0 1-24-24z" fill="#33404F" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M54 66h84v10H54z" fill="#2c3744"/><circle cx="72" cy="100" r="2" fill="#202831" opacity=".55"/><circle cx="98" cy="122" r="1.6" fill="#202831" opacity=".55"/><circle cx="118" cy="96" r="2.2" fill="#202831" opacity=".55"/><circle cx="84" cy="150" r="1.8" fill="#202831" opacity=".55"/><circle cx="122" cy="146" r="1.6" fill="#202831" opacity=".55"/><circle cx="104" cy="86" r="1.4" fill="#202831" opacity=".55"/>
+</svg></div><div class="hop" style="width:270px"><svg class="pot" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="62" ry="7" fill="rgba(40,30,20,.10)"/>
+<g fill="#5E8A55"><ellipse cx="100" cy="52" rx="9" ry="38"/><ellipse cx="74" cy="62" rx="8" ry="34" transform="rotate(-28 74 62)" fill="#7FA56C"/><ellipse cx="126" cy="62" rx="8" ry="34" transform="rotate(28 126 62)" fill="#7FA56C"/><ellipse cx="58" cy="82" rx="7" ry="28" transform="rotate(-55 58 82)"/><ellipse cx="142" cy="82" rx="7" ry="28" transform="rotate(55 142 82)"/></g><path d="M58 108h84l-11 66H69z" fill="#8C9C6A" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M50 96h100v16H50z" fill="#78865b" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><circle cx="80" cy="130" r="2" fill="#576142" opacity=".55"/><circle cx="110" cy="140" r="1.6" fill="#576142" opacity=".55"/><circle cx="96" cy="160" r="2" fill="#576142" opacity=".55"/><circle cx="124" cy="124" r="1.5" fill="#576142" opacity=".55"/><circle cx="74" cy="156" r="1.4" fill="#576142" opacity=".55"/>
+</svg></div><div class="hop" style="width:210px"><svg class="pot" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="62" ry="7" fill="rgba(40,30,20,.10)"/>
+<path d="M64 118h72l10 56H54z" fill="#E6DAC2" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M146 132c14 2 14 26 0 28" fill="none" stroke="#c6bba7" stroke-width="7" stroke-linecap="round"/><path d="M50 62h100l-28 44H78z" fill="#c6bba7" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M70 106h60v12H70z" fill="#E6DAC2" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M50 62h100v8H50z" fill="#8f8778" opacity=".35"/><circle cx="80" cy="140" r="2" fill="#8f8778" opacity=".55"/><circle cx="110" cy="156" r="1.6" fill="#8f8778" opacity=".55"/><circle cx="124" cy="136" r="1.8" fill="#8f8778" opacity=".55"/><circle cx="92" cy="82" r="1.6" fill="#8f8778" opacity=".55"/><circle cx="112" cy="88" r="1.4" fill="#8f8778" opacity=".55"/>
+</svg></div><div class="hop" style="width:200px"><svg class="pot" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="62" ry="7" fill="rgba(40,30,20,.10)"/>
+<path d="M40 104h120c0 40-26 68-60 68s-60-28-60-68z" fill="#A8C2CE" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><ellipse cx="100" cy="104" rx="60" ry="10" fill="#90a7b1" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M84 172h32v6H84z" fill="#90a7b1"/><circle cx="70" cy="126" r="2" fill="#687880" opacity=".55"/><circle cx="100" cy="140" r="1.6" fill="#687880" opacity=".55"/><circle cx="128" cy="122" r="2" fill="#687880" opacity=".55"/><circle cx="90" cy="158" r="1.5" fill="#687880" opacity=".55"/><circle cx="118" cy="156" r="1.8" fill="#687880" opacity=".55"/>
+</svg></div><div class="hop" style="width:180px"><svg class="pot" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="62" ry="7" fill="rgba(40,30,20,.10)"/>
+<path d="M100 8L60 100M100 8l40 92M100 8v92" stroke="#B49A74" stroke-width="2.5" fill="none"/><path d="M56 100h88c0 34-20 56-44 56s-44-22-44-56z" fill="#F4F1EA" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><ellipse cx="100" cy="100" rx="44" ry="7" fill="#d2cfc9"/><g fill="#7FA56C"><circle cx="62" cy="112" r="6"/><circle cx="58" cy="126" r="6"/><circle cx="60" cy="140" r="6"/><circle cx="56" cy="154" r="5.5"/><circle cx="60" cy="168" r="5"/><circle cx="140" cy="114" r="6"/><circle cx="144" cy="128" r="6"/><circle cx="141" cy="142" r="5.5"/></g><circle cx="84" cy="120" r="1.8" fill="#979591" opacity=".55"/><circle cx="110" cy="136" r="2" fill="#979591" opacity=".55"/><circle cx="100" cy="118" r="1.5" fill="#979591" opacity=".55"/><circle cx="120" cy="124" r="1.6" fill="#979591" opacity=".55"/>
+</svg></div></div>
+          <div style="height:26px;background:#C9B79A;border-radius:14px 14px 0 0;margin:0 -10px"></div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section id="shop" class="sec" style="padding:0 0 110px" aria-labelledby="shop-title">
+        <div class="wrap">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-bottom:34px">
+            <h2 id="shop-title" class="x h2" style="font-size:52px;line-height:1">Shop</h2>
+            <div role="group" aria-label="Filter by type" style="display:flex;flex-wrap:wrap;gap:8px" data-cats></div>
+          </div>
+          <div class="grid" data-grid></div>
+          <noscript><p style="background:#F6F4F0;border-radius:28px;padding:32px">The shop needs JavaScript to show the pots and the cart. Please turn it on and reload the page.</p></noscript>
+        </div>
+      </section>
+
+      <section id="shipping" class="sec" style="padding:0 0 110px" aria-label="Shipping options">
+        <div class="wrap">
+          <div class="shipbar">
+            <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2F6B4F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8z"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><div><p style="font-weight:700;font-size:18px">Standard, $12</p><p style="color:#5E5C66;font-size:15px">Free over $150. Australia Post, 3 to 6 business days.</p></div></div>
+            <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2F6B4F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><div><p style="font-weight:700;font-size:18px">Express, $22</p><p style="color:#5E5C66;font-size:15px">Australia Post Express, 1 to 3 business days.</p></div></div>
+            <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2F6B4F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l2-6h14l2 6M4 10v10h16V10M9 20v-6h6v6"/></svg><div><p style="font-weight:700;font-size:18px">Studio pick-up, free</p><p style="color:#5E5C66;font-size:15px">Collect in Sydney, ready in 2 business days.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="sec" style="padding:0 0 110px" aria-labelledby="feat-title">
+        <div class="wrap"><div class="feat">
+          <div class="feat-art"><svg class="pot" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="62" ry="7" fill="rgba(40,30,20,.10)"/>
+<path d="M64 118h72l10 56H54z" fill="#E6DAC2" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M146 132c14 2 14 26 0 28" fill="none" stroke="#c6bba7" stroke-width="7" stroke-linecap="round"/><path d="M50 62h100l-28 44H78z" fill="#c6bba7" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M70 106h60v12H70z" fill="#E6DAC2" stroke="rgba(40,30,20,.22)" stroke-width="1.5"/><path d="M50 62h100v8H50z" fill="#8f8778" opacity=".35"/><circle cx="80" cy="140" r="2" fill="#8f8778" opacity=".55"/><circle cx="110" cy="156" r="1.6" fill="#8f8778" opacity=".55"/><circle cx="124" cy="136" r="1.8" fill="#8f8778" opacity=".55"/><circle cx="92" cy="82" r="1.6" fill="#8f8778" opacity=".55"/><circle cx="112" cy="88" r="1.4" fill="#8f8778" opacity=".55"/>
+</svg></div>
+          <div class="feat-text">
+            <p class="pill">Piece of the month</p>
+            <h2 id="feat-title" class="x h2" style="font-size:52px;line-height:1.02">The pour-over set</h2>
+            <p style="font-size:18px;max-width:440px;color:#E4F0E9">A dripper and a 600 ml carafe, glazed in Oat or Ink. It takes standard size 02 filters and makes two good cups.</p>
+            <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:6px"><a class="btn btn-w" href="#/product/pour-over-set">View the set</a><span class="x" style="font-size:26px">$110</span></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section id="care" class="sec" style="padding:0 0 110px" aria-labelledby="care-title">
+        <div class="wrap">
+          <h2 id="care-title" class="x h2" style="font-size:52px;line-height:1;margin-bottom:12px">Care guide</h2>
+          <p style="color:#5E5C66;margin-bottom:36px;max-width:520px">Look after your pots and they'll outlive the plants in them.</p>
+          <div class="care">
+            <div style="background:#F9E1D3;border-radius:28px;padding:32px"><h3 class="x" style="font-size:24px;line-height:1.2;margin-bottom:10px">Water from the bottom</h3><p style="color:#3D3C44">Sit planters in the saucer and let the soil drink for ten minutes, then tip out the rest.</p></div>
+            <div style="background:#F7EBC6;border-radius:28px;padding:32px"><h3 class="x" style="font-size:24px;line-height:1.2;margin-bottom:10px">Wash with a soft sponge</h3><p style="color:#3D3C44">Mugs and bowls are dishwasher safe. Keep scourers away from the glaze.</p></div>
+            <div style="background:#DCEAF0;border-radius:28px;padding:32px"><h3 class="x" style="font-size:24px;line-height:1.2;margin-bottom:10px">Mind the jump in temperature</h3><p style="color:#3D3C44">Don't pour boiling water into a cold mug straight from the fridge.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="sec" style="background:#F6F4F0;padding:110px 0" aria-labelledby="rev-title">
+        <div class="wrap">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px">
+            <h2 id="rev-title" class="x h2" style="font-size:52px;line-height:1">Loved in 900 homes</h2>
+            <p style="font-weight:700"><span style="color:#2F6B4F;letter-spacing:2px" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.9 from 380 reviews</p>
+          </div>
+          <div class="revs">
+            <figure style="background:#FFFFFF;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px"><span style="color:#2F6B4F;letter-spacing:2px" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote style="font-size:16px;line-height:1.55;flex:1">Looks even better than the photos. My morning coffee has become a whole ritual.</blockquote><figcaption style="font-size:14px"><span style="font-weight:700">Priya S.</span><span style="display:block;color:#5E5C66">Bought the pour-over set</span></figcaption></figure>
+            <figure style="background:#FFFFFF;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px"><span style="color:#2F6B4F;letter-spacing:2px" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote style="font-size:16px;line-height:1.55;flex:1">Drains perfectly and the saucer actually matches. My Boston fern is thriving.</blockquote><figcaption style="font-size:14px"><span style="font-weight:700">Jack M.</span><span style="display:block;color:#5E5C66">Bought the fern planter</span></figcaption></figure>
+            <figure style="background:#FFFFFF;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px"><span style="color:#2F6B4F;letter-spacing:2px" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote style="font-size:16px;line-height:1.55;flex:1">The handle fits my hand exactly. I ordered three more for the office.</blockquote><figcaption style="font-size:14px"><span style="font-weight:700">Olivia R.</span><span style="display:block;color:#5E5C66">Bought the speckled mug</span></figcaption></figure>
+            <figure style="background:#FFFFFF;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px"><span style="color:#2F6B4F;letter-spacing:2px" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote style="font-size:16px;line-height:1.55;flex:1">Small, sweet and beautifully packed. Arrived in two days.</blockquote><figcaption style="font-size:14px"><span style="font-weight:700">Ben T.</span><span style="display:block;color:#5E5C66">Bought the bud vase</span></figcaption></figure>
+          </div>
+          <p style="font-size:14px;color:#5E5C66;margin-top:18px">Sample reviews and numbers for this demo shop.</p>
+        </div>
+      </section>
+
+      <section id="newsletter" class="sec" style="padding:110px 0" aria-labelledby="nl-title">
+        <div class="wrap"><div class="nlbox">
+          <div><h2 id="nl-title" class="x h2" style="font-size:44px;line-height:1.05;margin-bottom:12px">First pick of each new batch</h2><p style="color:#3D3C44;max-width:460px">One email when a new batch comes out of the kiln. Usually once a month, never more.</p></div>
+          <div>
+            <form class="nl" style="display:flex;gap:10px" data-nl><label for="nl-mk" class="sr-only">Email address</label><input id="nl-mk" type="email" placeholder="Your email" autocomplete="email" required><button type="submit" class="btn btn-f">Sign up</button></form>
+            <p role="status" style="font-weight:700;font-size:18px" data-nl-done hidden>Thanks, you're on the list. (This is a demo, so no email was saved.)</p>
+          </div>
+        </div></div>
+      </section>
+    </div>
+
+    <div id="view" hidden></div>
   </main>
 
-  <footer class="site-footer on-dark">
-    <div class="wrap footer-inner">
-      <div class="footer-brand">
-        <img src="../../assets/brand/codehaven-logo-white.svg" alt="CodeHaven" width="148" height="28">
-        <p>Custom websites for Sydney's local businesses.</p>
+  <footer class="ft" style="background:#2F6B4F;color:#FFFFFF;padding:64px 0 40px">
+    <div class="wrap">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;margin-bottom:40px">
+        <div><p class="x" style="font-size:40px;line-height:1;margin-bottom:10px">fern&amp;clay</p><p style="color:#D6E8DE;max-width:340px">Handmade pottery from a small studio in Sydney.</p></div>
+        <div style="display:flex;gap:56px;flex-wrap:wrap">
+          <div style="display:flex;flex-direction:column;gap:6px"><p style="font-weight:700">Help</p><a href="#shipping">Shipping and returns</a><a href="#care">Care guide</a><a href="#top">Contact us</a></div>
+          <div style="display:flex;flex-direction:column;gap:6px"><p style="font-weight:700">Follow</p><a href="#top">Instagram</a><a href="#top">TikTok</a></div>
+        </div>
       </div>
-      <address class="footer-col">
-        <a href="mailto:hello@codehaven.com.au">hello@codehaven.com.au</a>
-        <a href="tel:+61401431306">0401 431 306</a>
-        <span>Weekdays after 4 pm and Saturdays</span>
-      </address>
-      <nav aria-label="Footer">
-        <ul class="footer-col">
-          <li><a href="../../index.html#work">Our work</a></li>
-          <li><a href="../../index.html#pricing">Pricing</a></li>
-          <li><a href="../../index.html#faq">FAQ</a></li>
-          <li><a href="../../salon-websites.html">Salon websites</a></li>
-          <li><a href="../../web-design-northern-beaches.html">Northern Beaches web design</a></li>
-          <li><a href="../../contact.html">Contact</a></li>
-          <li><a href="../../privacy.html">Privacy policy</a></li>
-        </ul>
-      </nav>
-      <p class="footer-note">ABN 29 891 515 369. Based in Forestville, on Sydney's Northern Beaches.</p>
+      <p style="border-top:1px solid #4C8468;padding-top:22px;font-size:14px;color:#D6E8DE">Demo shop designed and built by <a href="../../index.html">CodeHaven</a>. Fern &amp; Clay is a made-up business.</p>
     </div>
   </footer>
+</div>
 </body>
 </html>

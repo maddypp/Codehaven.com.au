@@ -11,7 +11,7 @@ It's plain HTML, CSS and JavaScript. There are no frameworks, no build step and 
 | `index.html` | Homepage |
 | `contact.html` | Contact page with the enquiry form |
 | `privacy.html` | Privacy policy (a plain-English draft to check before going live) |
-| `demos/*/index.html` | "Coming soon" pages for the four demo sites. Each full demo will replace its page at the same address. |
+| `demos/*/index.html` | The four demo sites. Bloom Street Hair (salon) and Fern & Clay (pottery shop) are built, each with its own styles, script and fonts in its folder. The others are "Coming soon" pages until their full demo replaces them at the same address. |
 | `404.html` | "Page not found", shown for any address that doesn't exist |
 | `styleguide.html` | The shared colours, type and buttons on one page. Not linked from the site, and Google is asked not to list it. |
 | `css/styles.css` | All the styles, written phone first and in page order |
