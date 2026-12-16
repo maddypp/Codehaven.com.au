@@ -1,89 +1,305 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bloom Street Hair demo, coming soon | CodeHaven</title>
-  <meta name="description" content="A CodeHaven demo salon website. Coming soon.">
-  <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#FFFFFF">
-
-  <link rel="icon" href="../../favicon.ico" sizes="32x32">
-  <link rel="icon" href="../../assets/brand/codehaven-icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-
-  <link rel="preload" href="../../fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../../fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../css/styles.css">
-  <script>document.documentElement.classList.add('js');</script>
-  <script src="../../js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloom Street Hair | Demo salon website by CodeHaven</title>
+<meta name="description" content="A demo salon website by CodeHaven: services and prices, before and after photos, online booking, team, Google reviews and opening hours. Bloom Street Hair is a made-up salon.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFF8F6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bodoni-moda-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="salon.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="../../index.html"><img src="../../assets/brand/codehaven-logo.svg" alt="CodeHaven" width="154" height="29"></a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="../../index.html#work">Our work</a></li>
-          <li><a href="../../index.html#pricing">Pricing</a></li>
-          <li><a href="../../index.html#process">How it works</a></li>
-          <li><a href="../../index.html#faq">FAQ</a></li>
-          <li><a href="../../contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="btn btn-teal header-cta" href="../../contact.html">Get a free mockup</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      </button>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="pt">
+  <header class="wrap hdr" style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:26px;padding-bottom:26px">
+    <a href="#main" style="text-decoration:none;display:flex;align-items:center;gap:12px" aria-label="Bloom Street Hair, home">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="#B83D62"><ellipse cx="20" cy="10" rx="6" ry="9"/><ellipse cx="20" cy="30" rx="6" ry="9"/><ellipse cx="10" cy="20" rx="9" ry="6"/><ellipse cx="30" cy="20" rx="9" ry="6"/></g><circle cx="20" cy="20" r="5" fill="#5A1F33"/></svg>
+      <span class="serif logo-t" style="font-size:25px;color:#2E1A22;white-space:nowrap">Bloom Street Hair</span>
+    </a>
+    <nav class="nav" aria-label="Main" style="display:flex;gap:30px"><a href="#services">Services</a><a href="#team">Team</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#visit">Visit us</a></nav>
+    <a class="btn btn-plum hdr-btn" href="#book">Book now</a>
   </header>
 
   <main id="main">
-    <section class="soon" aria-labelledby="soon-title">
-      <div class="wrap soon-inner">
-        <span class="badge">Demo site, coming soon</span>
-        <h1 id="soon-title">The Bloom Street Hair demo is on its way</h1>
-        <p class="soon-lead">We're building a full salon demo where you can choose a stylist, a service and a time, then book without picking up the phone. It isn't ready yet, so check back soon.</p>
-        <ul class="check-list" aria-label="What the demo will show">
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Online booking</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Service menu and prices</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Google reviews</li>
-        </ul>
-        <div class="btn-row">
-          <a class="btn btn-teal" href="../../contact.html">Get a free mockup</a>
-          <a class="btn btn-line" href="../../index.html#work">Back to our work</a>
+    <section class="wrap" style="padding-top:36px;padding-bottom:96px">
+      <div class="hero">
+        <div>
+          <p style="color:#6B4A57;font-weight:500;margin-bottom:22px">A small hair salon on Bloom Street, Sydney</p>
+          <h1 class="serif h1" style="font-size:78px;line-height:1.02;margin-bottom:26px">Hair that feels like yours again.</h1>
+          <p style="font-size:19px;color:#4A2F3A;max-width:470px;margin-bottom:34px">Cuts, colour and styling from a team who listen before they pick up the scissors. Book online any time, even at midnight.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px"><a class="btn btn-plum" href="#book">Book an appointment</a><a class="btn btn-line" href="#services">See prices</a></div>
+          <a href="#reviews" style="display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:#2E1A22;background:#FFFFFF;border-radius:999px;padding:10px 20px 10px 12px">
+            <span style="width:38px;height:38px;border-radius:999px;background:#FBE9EE;display:flex;align-items:center;justify-content:center;font-weight:700;color:#5A1F33">4.9</span>
+            <span style="display:flex;flex-direction:column;line-height:1.3"><span style="display:inline-flex;gap:2px" role="img" aria-label="5 out of 5 stars"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg></span><span style="font-size:14px;color:#6B4A57">212 Google reviews</span></span>
+          </a>
+        </div>
+        <div class="hero-art" style="position:relative">
+          <svg viewBox="0 0 480 600" width="100%" style="display:block" role="img" aria-label="A soft arch with flowing lines like hair">
+            <defs>
+              <linearGradient id="pt-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE9EE"/><stop offset=".55" stop-color="#F2B8C8"/><stop offset="1" stop-color="#B83D62"/></linearGradient>
+              <clipPath id="pt-arch"><path d="M40 600V240a200 200 0 0 1 400 0v360z"/></clipPath>
+            </defs>
+            <path d="M40 600V240a200 200 0 0 1 400 0v360z" fill="url(#pt-g)"/>
+            <g clip-path="url(#pt-arch)" fill="none" stroke-linecap="round">
+              <path class="strand" d="M120 40C60 200 260 260 170 420S220 600 260 640" stroke="#FFFFFF" stroke-width="10" opacity=".85"/>
+              <path class="strand s2" d="M200 30C140 190 340 250 250 410S300 590 340 640" stroke="#5A1F33" stroke-width="8" opacity=".55"/>
+              <path class="strand s3" d="M280 30C220 190 420 250 330 410S380 590 420 640" stroke="#FFFFFF" stroke-width="6" opacity=".7"/>
+              <path class="strand s4" d="M60 120C20 260 180 300 100 460S150 600 180 640" stroke="#5A1F33" stroke-width="5" opacity=".35"/>
+            </g>
+          </svg>
+          <div class="float-in" style="position:absolute;left:-8px;bottom:48px;background:#FFFFFF;border-radius:18px;padding:16px 20px;box-shadow:0 18px 40px -18px rgba(90,31,51,.45);display:flex;align-items:center;gap:14px">
+            <span aria-hidden="true" style="width:12px;height:12px;border-radius:99px;background:#2F9E6B;box-shadow:0 0 0 5px #DDF3E8"></span>
+            <span style="line-height:1.35"><span style="display:block;font-size:14px;color:#6B4A57">Next free appointment</span><span style="font-weight:600">Today, 2:30 pm with Jess</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="sec" style="background:#FFFFFF;padding:104px 0">
+      <div class="wrap">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px">
+          <h2 class="serif h2" style="font-size:54px;line-height:1.05">Services and prices</h2>
+          <p style="max-width:420px;color:#6B4A57">Prices are a guide. Long or thick hair can take longer, and we always tell you the price before we start.</p>
+        </div>
+        <div class="menu"><div><h3 class="serif" style="font-size:30px;margin-bottom:6px">Cuts</h3><ul style="list-style:none;padding:0"><li class="mi"><span><span style="display:block;font-weight:600">Women's cut and blow-dry</span><span style="font-size:14px;color:#6B4A57">1 hour</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$85</span></li><li class="mi"><span><span style="display:block;font-weight:600">Men's cut</span><span style="font-size:14px;color:#6B4A57">30 min</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$45</span></li><li class="mi"><span><span style="display:block;font-weight:600">Kids' cut, under 12</span><span style="font-size:14px;color:#6B4A57">30 min</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$30</span></li><li class="mi"><span><span style="display:block;font-weight:600">Fringe tidy between cuts</span><span style="font-size:14px;color:#6B4A57">10 min</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$15</span></li></ul></div><div><h3 class="serif" style="font-size:30px;margin-bottom:6px">Colour</h3><ul style="list-style:none;padding:0"><li class="mi"><span><span style="display:block;font-weight:600">Full colour</span><span style="font-size:14px;color:#6B4A57">1.5 hours</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">from $140</span></li><li class="mi"><span><span style="display:block;font-weight:600">Root touch-up</span><span style="font-size:14px;color:#6B4A57">1 hour</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$95</span></li><li class="mi"><span><span style="display:block;font-weight:600">Balayage</span><span style="font-size:14px;color:#6B4A57">3 hours</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">from $260</span></li><li class="mi"><span><span style="display:block;font-weight:600">Toner and gloss</span><span style="font-size:14px;color:#6B4A57">30 min</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$60</span></li></ul></div><div><h3 class="serif" style="font-size:30px;margin-bottom:6px">Styling</h3><ul style="list-style:none;padding:0"><li class="mi"><span><span style="display:block;font-weight:600">Blow-dry</span><span style="font-size:14px;color:#6B4A57">45 min</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$55</span></li><li class="mi"><span><span style="display:block;font-weight:600">Event or up-style</span><span style="font-size:14px;color:#6B4A57">1 hour</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">from $90</span></li><li class="mi"><span><span style="display:block;font-weight:600">Bridal trial</span><span style="font-size:14px;color:#6B4A57">1.5 hours</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">from $120</span></li><li class="mi"><span><span style="display:block;font-weight:600">Treatment add-on</span><span style="font-size:14px;color:#6B4A57">15 min</span></span><span class="lead" aria-hidden="true"></span><span style="font-weight:600;white-space:nowrap">$25</span></li></ul></div></div>
+      </div>
+    </section>
+
+
+    <section id="results" class="sec" style="padding:104px 0">
+      <div class="wrap ba-grid">
+        <div>
+          <h2 class="serif h2" style="font-size:54px;line-height:1.05;margin-bottom:18px">Before and after</h2>
+          <p style="color:#4A2F3A;margin-bottom:28px">Drag the handle to see the change. Every result starts with a chat about what you want and what your hair can do.</p>
+          <div role="group" aria-label="Choose an example" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px">
+            <button type="button" class="ba-tab on" aria-pressed="true" data-ex="0">Balayage</button><button type="button" class="ba-tab" aria-pressed="false" data-ex="1">Colour correction</button><button type="button" class="ba-tab" aria-pressed="false" data-ex="2">Cut and style</button>
+          </div>
+          <p style="font-size:14px;color:#6B4A57">Drawings for this demo site. A real salon would show its own photos here.</p>
+        </div>
+        <div><div class="ba-ex" data-ex-panel="0">
+<div class="ba">
+  <svg viewBox="250 135 1100 825" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="900" fill="#F3E4E0"/><path d="M440 900c20-170 150-250 360-250s340 80 360 250z" fill="#F4F0EE"/><path d="M630 250C600 120 1000 120 970 250C1010 420 1000 620 1040 820H560C600 620 590 420 630 250z" fill="#4A3229"/><path d="M690 220C670 420 720 600 700 800" fill="none" stroke="#3A251E" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M740 220C720 420 770 600 750 800" fill="none" stroke="#3A251E" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M790 220C770 420 820 600 800 800" fill="none" stroke="#3A251E" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M840 220C820 420 870 600 850 800" fill="none" stroke="#3A251E" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M890 220C870 420 920 600 900 800" fill="none" stroke="#3A251E" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg>
+  <div class="ba-after"><svg viewBox="250 135 1100 825" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="900" fill="#FBE9EE"/><path d="M440 900c20-170 150-250 360-250s340 80 360 250z" fill="#F4F0EE"/><defs><linearGradient id="pt-bal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A3229"/><stop offset="0.35" stop-color="#7A5236"/><stop offset="0.75" stop-color="#C99A64"/><stop offset="1" stop-color="#E8C590"/></linearGradient></defs><path d="M630 250C600 120 1000 120 970 250C1000 360 960 420 1010 520C1060 620 990 700 1050 820H550C610 700 540 620 590 520C640 420 600 360 630 250z" fill="url(#pt-bal)"/><path d="M690 220C670 420 720 600 700 800" fill="none" stroke="#F6DDB0" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M740 220C720 420 770 600 750 800" fill="none" stroke="#F6DDB0" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M790 220C770 420 820 600 800 800" fill="none" stroke="#F6DDB0" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M840 220C820 420 870 600 850 800" fill="none" stroke="#F6DDB0" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M890 220C870 420 920 600 900 800" fill="none" stroke="#F6DDB0" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg></div>
+  <span class="ba-tag" style="left:18px">Before</span><span class="ba-tag" style="right:18px">After</span>
+  <div class="ba-line"><span class="ba-knob" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="position:static;width:22px;height:22px"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+  <input class="ba-range" type="range" min="0" max="100" step="1" value="50" aria-label="Drag to compare before and after">
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px;font-size:15px;color:#6B4A57"><p><span style="font-weight:600;color:#2E1A22">Before:</span> Flat box-dye brown, three months of regrowth.</p><p style="text-align:right"><span style="font-weight:600;color:#2E1A22">After:</span> Soft balayage with a toner and loose waves. Three hours with Priya.</p></div>
+</div><div class="ba-ex" data-ex-panel="1" hidden>
+<div class="ba">
+  <svg viewBox="250 135 1100 825" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="900" fill="#F3E4E0"/><path d="M440 900c20-170 150-250 360-250s340 80 360 250z" fill="#F4F0EE"/><defs><linearGradient id="pt-cc0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E2A22"/><stop offset="0.3" stop-color="#3E2A22"/><stop offset="0.38" stop-color="#C0702E"/><stop offset="0.62" stop-color="#D98A3A"/><stop offset="0.7" stop-color="#6A4330"/><stop offset="1" stop-color="#6A4330"/></linearGradient></defs><path d="M630 250C600 120 1000 120 970 250C1010 420 1000 620 1040 820H560C600 620 590 420 630 250z" fill="url(#pt-cc0)"/><path d="M690 220C670 420 720 600 700 800" fill="none" stroke="#2E1E18" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M740 220C720 420 770 600 750 800" fill="none" stroke="#2E1E18" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M790 220C770 420 820 600 800 800" fill="none" stroke="#2E1E18" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M840 220C820 420 870 600 850 800" fill="none" stroke="#2E1E18" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M890 220C870 420 920 600 900 800" fill="none" stroke="#2E1E18" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg>
+  <div class="ba-after"><svg viewBox="250 135 1100 825" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="900" fill="#FBE9EE"/><path d="M440 900c20-170 150-250 360-250s340 80 360 250z" fill="#F4F0EE"/><defs><linearGradient id="pt-cc1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A3530"/><stop offset="1" stop-color="#6E564C"/></linearGradient></defs><path d="M630 250C600 120 1000 120 970 250C1010 420 1000 620 1040 820H560C600 620 590 420 630 250z" fill="url(#pt-cc1)"/><path d="M690 220C670 420 720 600 700 800" fill="none" stroke="#8E766A" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M740 220C720 420 770 600 750 800" fill="none" stroke="#8E766A" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M790 220C770 420 820 600 800 800" fill="none" stroke="#8E766A" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M840 220C820 420 870 600 850 800" fill="none" stroke="#8E766A" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M890 220C870 420 920 600 900 800" fill="none" stroke="#8E766A" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg></div>
+  <span class="ba-tag" style="left:18px">Before</span><span class="ba-tag" style="right:18px">After</span>
+  <div class="ba-line"><span class="ba-knob" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="position:static;width:22px;height:22px"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+  <input class="ba-range" type="range" min="0" max="100" step="1" value="50" aria-label="Drag to compare before and after">
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px;font-size:15px;color:#6B4A57"><p><span style="font-weight:600;color:#2E1A22">Before:</span> Orange band left by a home bleach kit.</p><p style="text-align:right"><span style="font-weight:600;color:#2E1A22">After:</span> Even, cool mocha brown. Colour correction over two visits.</p></div>
+</div><div class="ba-ex" data-ex-panel="2" hidden>
+<div class="ba">
+  <svg viewBox="250 135 1100 825" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="900" fill="#F3E4E0"/><path d="M440 900c20-170 150-250 360-250s340 80 360 250z" fill="#F4F0EE"/><path d="M630 250C600 120 1000 120 970 250C1010 420 1000 640 1050 860L1010 820L990 870L950 830L920 880L880 840L840 885L800 840L760 885L720 840L680 880L650 830L610 870L590 820L550 860C600 640 590 420 630 250z" fill="#8A5A3C"/><path d="M690 220C670 420 720 600 700 800" fill="none" stroke="#6E4630" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M740 220C720 420 770 600 750 800" fill="none" stroke="#6E4630" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M790 220C770 420 820 600 800 800" fill="none" stroke="#6E4630" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M840 220C820 420 870 600 850 800" fill="none" stroke="#6E4630" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M890 220C870 420 920 600 900 800" fill="none" stroke="#6E4630" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg>
+  <div class="ba-after"><svg viewBox="250 135 1100 825" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="900" fill="#FBE9EE"/><path d="M440 900c20-170 150-250 360-250s340 80 360 250z" fill="#F4F0EE"/><path d="M620 250C590 110 1010 110 980 250C1000 360 1000 470 1010 560H590C600 470 600 360 620 250z" fill="#8A5A3C"/><path d="M600 560h420" stroke="#6E4630" stroke-width="10" stroke-linecap="round"/><path d="M690 220C670 420 720 600 700 540" fill="none" stroke="#A97650" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M740 220C720 420 770 600 750 540" fill="none" stroke="#A97650" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M790 220C770 420 820 600 800 540" fill="none" stroke="#A97650" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M840 220C820 420 870 600 850 540" fill="none" stroke="#A97650" stroke-width="6" stroke-linecap="round" opacity=".45"/><path d="M890 220C870 420 920 600 900 540" fill="none" stroke="#A97650" stroke-width="6" stroke-linecap="round" opacity=".45"/></svg></div>
+  <span class="ba-tag" style="left:18px">Before</span><span class="ba-tag" style="right:18px">After</span>
+  <div class="ba-line"><span class="ba-knob" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="position:static;width:22px;height:22px"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+  <input class="ba-range" type="range" min="0" max="100" step="1" value="50" aria-label="Drag to compare before and after">
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px;font-size:15px;color:#6B4A57"><p><span style="font-weight:600;color:#2E1A22">Before:</span> Two years of growth and split ends.</p><p style="text-align:right"><span style="font-weight:600;color:#2E1A22">After:</span> A blunt bob that sits just above the shoulders. One hour with Jess.</p></div>
+</div></div>
+      </div>
+    </section>
+
+    <section id="book" class="sec" style="background:#FBE9EE;padding:104px 0" aria-labelledby="pt-book-h">
+      <div class="wrap">
+        <h2 id="pt-book-h" class="serif h2" style="font-size:54px;line-height:1.05;margin-bottom:12px">Book online</h2>
+        <p style="color:#4A2F3A;margin-bottom:40px;max-width:560px">Pick a service, a stylist and a time. It takes about a minute, and you'll get a text to confirm.</p>
+        
+<div class="bk-card">
+  <div class="bk-view" data-bk-form>
+    <div class="bk-grid">
+      <div class="bk-steps">
+        <fieldset class="bk-step">
+          <legend><span class="bk-n" aria-hidden="true">1</span>Choose a service</legend>
+          <div class="bk-svcs">
+            <button type="button" class="opt on" aria-pressed="true" data-svc="0"><span class="o-main">Cut and blow-dry</span><span class="o-row"><span>1 hour</span><span class="o-price">$85</span></span></button><button type="button" class="opt" aria-pressed="false" data-svc="1"><span class="o-main">Men&#x27;s cut</span><span class="o-row"><span>30 min</span><span class="o-price">$45</span></span></button><button type="button" class="opt" aria-pressed="false" data-svc="2"><span class="o-main">Full colour</span><span class="o-row"><span>1.5 hours</span><span class="o-price">$140</span></span></button><button type="button" class="opt" aria-pressed="false" data-svc="3"><span class="o-main">Balayage</span><span class="o-row"><span>3 hours</span><span class="o-price">$260</span></span></button><button type="button" class="opt" aria-pressed="false" data-svc="4"><span class="o-main">Blow-dry</span><span class="o-row"><span>45 min</span><span class="o-price">$55</span></span></button>
+          </div>
+        </fieldset>
+        <fieldset class="bk-step">
+          <legend><span class="bk-n" aria-hidden="true">2</span>Choose a stylist</legend>
+          <div class="bk-people">
+            <button type="button" class="opt person on" aria-pressed="true" data-who="0"><span class="o-face" aria-hidden="true">+</span><span class="o-main">Any stylist</span><span class="o-sub">First one free</span></button><button type="button" class="opt person" aria-pressed="false" data-who="1"><span class="o-face" aria-hidden="true">J</span><span class="o-main">Jess</span><span class="o-sub">Senior stylist</span></button><button type="button" class="opt person" aria-pressed="false" data-who="2"><span class="o-face" aria-hidden="true">P</span><span class="o-main">Priya</span><span class="o-sub">Colour specialist</span></button><button type="button" class="opt person" aria-pressed="false" data-who="3"><span class="o-face" aria-hidden="true">S</span><span class="o-main">Sam</span><span class="o-sub">Stylist</span></button>
+          </div>
+        </fieldset>
+        <fieldset class="bk-step">
+          <legend><span class="bk-n" aria-hidden="true">3</span>Choose a day and time</legend>
+          <div class="bk-days">
+            <button type="button" class="opt day" aria-pressed="false" data-day="0"><span class="o-dow">Thu</span><span class="o-date">17</span></button><button type="button" class="opt day on" aria-pressed="true" data-day="1"><span class="o-dow">Fri</span><span class="o-date">18</span></button><button type="button" class="opt day" aria-pressed="false" data-day="2"><span class="o-dow">Sat</span><span class="o-date">19</span></button><button type="button" class="opt day" aria-pressed="false" data-day="3"><span class="o-dow">Tue</span><span class="o-date">22</span></button><button type="button" class="opt day" aria-pressed="false" data-day="4"><span class="o-dow">Wed</span><span class="o-date">23</span></button>
+          </div>
+          <div class="bk-times">
+            <button type="button" class="opt slot" aria-pressed="false" data-time="0">9:00 am<span class="sr-only"></span></button><button type="button" class="opt slot" aria-pressed="false" data-time="1">10:30 am<span class="sr-only"></span></button><button type="button" class="opt slot" aria-pressed="false" data-time="2">11:15 am<span class="sr-only"></span></button><button type="button" class="opt slot" aria-pressed="false" data-time="3">1:00 pm<span class="sr-only"></span></button><button type="button" class="opt slot" aria-pressed="false" data-time="4">2:30 pm<span class="sr-only"></span></button><button type="button" class="opt slot" aria-pressed="false" data-time="5">3:30 pm<span class="sr-only"></span></button><button type="button" class="opt slot" aria-pressed="false" data-time="6">4:15 pm<span class="sr-only"></span></button><button type="button" class="opt slot" aria-pressed="false" data-time="7">5:00 pm<span class="sr-only"></span></button>
+          </div>
+        </fieldset>
+      </div>
+      <aside class="bk-sum" aria-live="polite" aria-label="Your booking">
+        <h3>Your booking</h3>
+        <dl>
+          <div><dt>Service</dt><dd data-sum="svc">Cut and blow-dry, 1 hour</dd></div>
+          <div><dt>Stylist</dt><dd data-sum="who">Any stylist</dd></div>
+          <div><dt>When</dt><dd data-sum="when">Choose a time</dd></div>
+          <div><dt>Price</dt><dd data-sum="price">$85</dd></div>
+        </dl>
+        <div class="bk-f"><label for="bk-name-pt">Your name</label><input id="bk-name-pt" type="text" autocomplete="name"></div>
+        <div class="bk-f"><label for="bk-mob-pt">Mobile number</label><input id="bk-mob-pt" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <button type="button" class="bk-go dis" aria-disabled="true" data-bk-go>Choose a time to continue</button>
+        <p class="bk-note">Free to change or cancel up to 24 hours before. You pay in the salon.</p>
+      </aside>
+    </div>
+  </div>
+  <div class="bk-view" data-bk-done hidden>
+    <div class="bk-done" role="status" tabindex="-1">
+      <div class="bk-tick" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color: var(--bk-go-ink)"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+      <h3>You're booked in</h3>
+      <p><span data-bk-line></span> We'll text you a reminder the day before.</p>
+      <p class="bk-demo">This is a demo site, so no real booking was made.</p>
+      <button type="button" class="bk-again" data-bk-again>Make another booking</button>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </section>
+
+
+    <section id="team" class="sec" style="background:#FFFFFF;padding:104px 0">
+      <div class="wrap">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px">
+          <h2 class="serif h2" style="font-size:54px;line-height:1.05">Meet the team</h2>
+          <p style="max-width:420px;color:#6B4A57">Three stylists, one small room. Pick someone you like the sound of, or let us match you.</p>
+        </div>
+        <div class="team"><article class="tm">
+  <div class="tm-art"><svg viewBox="0 0 400 400" role="img" aria-label="Drawn portrait of Jess"><rect width="400" height="400" fill="#FBE9EE"/><circle cx="200" cy="200" r="150" fill="#F6D3DD"/><path d="M128 180c-10-90 154-100 148 0 10 70 30 120 40 180H90c12-60 28-110 38-180z" fill="#C99A64"/><path d="M70 400c10-90 70-130 130-130s120 40 130 130z" fill="#5A1F33"/><path d="M175 250h50v40c0 14-50 14-50 0z" fill="#F1C7A8"/><ellipse cx="200" cy="190" rx="62" ry="74" fill="#F1C7A8"/><path d="M134 170c10-60 120-70 136-8-40-30-90-20-136 8z" fill="#D9AE77"/></svg></div>
+  <div><h3 class="serif" style="font-size:30px;line-height:1.1">Jess</h3><p style="color:#B83D62;font-weight:600;font-size:15px">Owner and senior stylist</p></div>
+  <p style="font-size:15px;color:#6B4A57">12 years cutting</p>
+  <p style="font-size:16px">Precision cuts, bobs and fixing home haircuts without judgement.</p>
+  <a class="btn btn-line" href="#book" data-book-who="1">Book with Jess</a>
+</article><article class="tm">
+  <div class="tm-art"><svg viewBox="0 0 400 400" role="img" aria-label="Drawn portrait of Priya"><rect width="400" height="400" fill="#FBE9EE"/><circle cx="200" cy="200" r="150" fill="#F6D3DD"/><circle cx="200" cy="96" r="40" fill="#2A1A16"/><path d="M70 400c10-90 70-130 130-130s120 40 130 130z" fill="#5A1F33"/><path d="M175 250h50v40c0 14-50 14-50 0z" fill="#B98563"/><ellipse cx="200" cy="190" rx="62" ry="74" fill="#B98563"/><path d="M136 182c-4-70 132-76 128 0-20-34-104-36-128 0z" fill="#2A1A16"/></svg></div>
+  <div><h3 class="serif" style="font-size:30px;line-height:1.1">Priya</h3><p style="color:#B83D62;font-weight:600;font-size:15px">Colour specialist</p></div>
+  <p style="font-size:15px;color:#6B4A57">8 years with colour</p>
+  <p style="font-size:16px">Balayage, blondes, and colour corrections that take more than one visit.</p>
+  <a class="btn btn-line" href="#book" data-book-who="2">Book with Priya</a>
+</article><article class="tm">
+  <div class="tm-art"><svg viewBox="0 0 400 400" role="img" aria-label="Drawn portrait of Sam"><rect width="400" height="400" fill="#FBE9EE"/><circle cx="200" cy="200" r="150" fill="#F6D3DD"/><path d="M70 400c10-90 70-130 130-130s120 40 130 130z" fill="#5A1F33"/><path d="M175 250h50v40c0 14-50 14-50 0z" fill="#8C5A3C"/><ellipse cx="200" cy="190" rx="62" ry="74" fill="#8C5A3C"/><path d="M138 168c0-58 124-62 124 0-14-18-36-22-62-20s-48 4-62 20z" fill="#1E1412"/></svg></div>
+  <div><h3 class="serif" style="font-size:30px;line-height:1.1">Sam</h3><p style="color:#B83D62;font-weight:600;font-size:15px">Stylist</p></div>
+  <p style="font-size:15px;color:#6B4A57">3 years, fades and short cuts</p>
+  <p style="font-size:16px">Men's cuts, kids' cuts and quick tidy-ups before work.</p>
+  <a class="btn btn-line" href="#book" data-book-who="3">Book with Sam</a>
+</article></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="sec" style="padding:104px 0">
+      <div class="wrap rv">
+        <div>
+          <h2 class="serif h2" style="font-size:54px;line-height:1.05;margin-bottom:28px">Loved on Google</h2>
+          <div style="display:flex;align-items:center;gap:18px;margin-bottom:24px"><span class="serif" style="font-size:72px;line-height:1">4.9</span><span style="display:flex;flex-direction:column;gap:4px"><span style="display:inline-flex;gap:2px" role="img" aria-label="5 out of 5 stars"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg></span><span style="color:#6B4A57;font-size:15px">from 212 reviews</span></span></div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:28px"><div style="display:grid;grid-template-columns:16px 1fr 38px;gap:10px;align-items:center;font-size:14px"><span>5</span><span style="height:8px;border-radius:8px;background:#F0DCE2;overflow:hidden"><span style="display:block;height:100%;width:92%;background:#B83D62"></span></span><span style="text-align:right;color:#6B4A57">92%</span></div><div style="display:grid;grid-template-columns:16px 1fr 38px;gap:10px;align-items:center;font-size:14px"><span>4</span><span style="height:8px;border-radius:8px;background:#F0DCE2;overflow:hidden"><span style="display:block;height:100%;width:6%;background:#B83D62"></span></span><span style="text-align:right;color:#6B4A57">6%</span></div><div style="display:grid;grid-template-columns:16px 1fr 38px;gap:10px;align-items:center;font-size:14px"><span>3</span><span style="height:8px;border-radius:8px;background:#F0DCE2;overflow:hidden"><span style="display:block;height:100%;width:1%;background:#B83D62"></span></span><span style="text-align:right;color:#6B4A57">1%</span></div><div style="display:grid;grid-template-columns:16px 1fr 38px;gap:10px;align-items:center;font-size:14px"><span>2</span><span style="height:8px;border-radius:8px;background:#F0DCE2;overflow:hidden"><span style="display:block;height:100%;width:0%;background:#B83D62"></span></span><span style="text-align:right;color:#6B4A57">0%</span></div><div style="display:grid;grid-template-columns:16px 1fr 38px;gap:10px;align-items:center;font-size:14px"><span>1</span><span style="height:8px;border-radius:8px;background:#F0DCE2;overflow:hidden"><span style="display:block;height:100%;width:1%;background:#B83D62"></span></span><span style="text-align:right;color:#6B4A57">1%</span></div></div>
+          <a class="btn btn-line" href="#reviews">Read all reviews on Google</a>
+          <p style="font-size:14px;color:#6B4A57;margin-top:18px">Sample reviews for this demo site.</p>
+        </div>
+        <div class="rv-cards"><figure style="background:#FFFFFF;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;gap:12px"><span aria-hidden="true" style="width:42px;height:42px;border-radius:999px;background:#FBE9EE;color:#5A1F33;display:flex;align-items:center;justify-content:center;font-weight:700">C</span><figcaption><span style="display:block;font-weight:600">Chloe M.</span><span style="font-size:14px;color:#6B4A57">2 weeks ago on Google</span></figcaption></div>
+<span style="display:inline-flex;gap:2px" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg></span>
+<blockquote style="font-size:16px;line-height:1.6">Jess fixed a box-dye disaster I'd been hiding under hats for months. She talked me through every step and the colour is exactly what I showed her.</blockquote></figure><figure style="background:#FFFFFF;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;gap:12px"><span aria-hidden="true" style="width:42px;height:42px;border-radius:999px;background:#FBE9EE;color:#5A1F33;display:flex;align-items:center;justify-content:center;font-weight:700">D</span><figcaption><span style="display:block;font-weight:600">Daniel R.</span><span style="font-size:14px;color:#6B4A57">1 month ago on Google</span></figcaption></div>
+<span style="display:inline-flex;gap:2px" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg></span>
+<blockquote style="font-size:16px;line-height:1.6">Booked online at 10 at night and was in the chair at 9 the next morning. Quick, friendly, and the best fade I've had in years.</blockquote></figure><figure style="background:#FFFFFF;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;gap:12px"><span aria-hidden="true" style="width:42px;height:42px;border-radius:999px;background:#FBE9EE;color:#5A1F33;display:flex;align-items:center;justify-content:center;font-weight:700">A</span><figcaption><span style="display:block;font-weight:600">Aisha K.</span><span style="font-size:14px;color:#6B4A57">3 weeks ago on Google</span></figcaption></div>
+<span style="display:inline-flex;gap:2px" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg></span>
+<blockquote style="font-size:16px;line-height:1.6">Priya is a balayage wizard. Three hours flew by, the tea was good, and I keep catching myself in shop windows.</blockquote></figure><figure style="background:#FFFFFF;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;gap:12px"><span aria-hidden="true" style="width:42px;height:42px;border-radius:999px;background:#FBE9EE;color:#5A1F33;display:flex;align-items:center;justify-content:center;font-weight:700">M</span><figcaption><span style="display:block;font-weight:600">Margaret T.</span><span style="font-size:14px;color:#6B4A57">2 months ago on Google</span></figcaption></div>
+<span style="display:inline-flex;gap:2px" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#B83D62" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg></span>
+<blockquote style="font-size:16px;line-height:1.6">I've been coming here for six years. They remember how I like it and they never rush me.</blockquote></figure></div>
+      </div>
+    </section>
+
+
+    <section id="story" class="sec" style="background:#FFFFFF;padding:104px 0">
+      <div class="wrap story">
+        <div style="max-width:480px"><svg viewBox="0 0 560 520" width="100%" style="display:block" role="img" aria-label="Drawing of the Bloom Street Hair shopfront">
+<rect width="560" height="520" rx="28" fill="#FBE9EE"/>
+<rect x="60" y="90" width="440" height="380" fill="#FFFFFF"/>
+<rect x="60" y="90" width="440" height="70" fill="#5A1F33"/>
+<text x="280" y="135" text-anchor="middle" font-family="Bodoni Moda, serif" font-size="30" fill="#FFFFFF">Bloom Street Hair</text>
+<path d="M110 470V280a70 70 0 0 1 140 0v190z" fill="#F6D3DD"/><path d="M110 470V280a70 70 0 0 1 140 0v190" fill="none" stroke="#5A1F33" stroke-width="6"/>
+<path d="M300 470V260a80 80 0 0 1 160 0v210z" fill="#F2B8C8"/><path d="M300 470V260a80 80 0 0 1 160 0v210" fill="none" stroke="#5A1F33" stroke-width="6"/>
+<circle cx="440" cy="380" r="7" fill="#5A1F33"/>
+<g transform="translate(180 330)"><ellipse cx="0" cy="-30" rx="12" ry="20" fill="#B83D62"/><ellipse cx="0" cy="10" rx="12" ry="20" fill="#B83D62"/><ellipse cx="-20" cy="-10" rx="20" ry="12" fill="#B83D62"/><ellipse cx="20" cy="-10" rx="20" ry="12" fill="#B83D62"/><circle cx="0" cy="-10" r="9" fill="#5A1F33"/></g>
+<path d="M40 470h480" stroke="#E2C3CD" stroke-width="8" stroke-linecap="round"/>
+</svg></div>
+        <div>
+          <h2 class="serif h2" style="font-size:54px;line-height:1.05;margin-bottom:22px">Our story</h2>
+          <p style="margin-bottom:16px">Jess opened Bloom Street in 2015 with two chairs, a kettle and a promise to never rush anyone out the door. The kettle has been replaced twice. The promise hasn't.</p>
+          <p style="color:#4A2F3A">Today it's a team of three who know most clients by name. We use cruelty-free colour, we tell you the price before we start, and we'd rather talk you out of a cut than give you one you'll regret.</p>
+          <div class="facts">
+            <div style="background:#FFF8F6;border-radius:18px;padding:18px 20px"><p class="serif" style="font-size:30px;line-height:1.1">2015</p><p style="font-size:15px;color:#6B4A57">Opened on Bloom Street</p></div>
+            <div style="background:#FFF8F6;border-radius:18px;padding:18px 20px"><p class="serif" style="font-size:30px;line-height:1.1">3</p><p style="font-size:15px;color:#6B4A57">Stylists, no juniors practising on you</p></div>
+            <div style="background:#FFF8F6;border-radius:18px;padding:18px 20px"><p class="serif" style="font-size:30px;line-height:1.1">100%</p><p style="font-size:15px;color:#6B4A57">Cruelty-free colour</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="faq" class="sec" style="padding:104px 0">
+      <div class="wrap faq">
+        <div>
+          <h2 class="serif h2" style="font-size:54px;line-height:1.05;margin-bottom:18px">Questions</h2>
+          <p style="color:#4A2F3A;margin-bottom:24px">The things people ask us most. Can't see yours? Give us a call and we'll help.</p>
+          <a class="btn btn-plum" href="tel:+61255504821">Call (02) 5550 4821</a>
+        </div>
+        <div style="border-top:1px solid #F0DCE2"><details open><summary>Do I need a patch test before colour?<span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#5A1F33" stroke-width="2.6" stroke-linecap="round"/></svg></span></summary><p class="ans">Yes, if it's your first colour with us or it's been more than six months. It takes two minutes and needs to be done at least 48 hours before your appointment. Pop in any time we're open, no booking needed.</p></details><details><summary>What if I need to cancel?<span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#5A1F33" stroke-width="2.6" stroke-linecap="round"/></svg></span></summary><p class="ans">You can change or cancel for free up to 24 hours before through the link in your text. Later than that, or if you don't show, we may charge half the service price, because that time can't be filled.</p></details><details><summary>How long does balayage last?<span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#5A1F33" stroke-width="2.6" stroke-linecap="round"/></svg></span></summary><p class="ans">The colour grows out softly, so most clients come back every three to six months. A toner refresh every eight to ten weeks keeps it from turning brassy.</p></details><details><summary>How should I come to a colour appointment?<span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#5A1F33" stroke-width="2.6" stroke-linecap="round"/></svg></span></summary><p class="ans">Come with dry hair. Unwashed for a day or two is fine. Bring a few photos of looks you like, and of looks you don't, which helps just as much.</p></details><details><summary>Do you take walk-ins?<span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#5A1F33" stroke-width="2.6" stroke-linecap="round"/></svg></span></summary><p class="ans">When a chair is free, yes. The booking section above shows today's free times, so check there before you head over.</p></details><details><summary>Can I bring my kids?<span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#5A1F33" stroke-width="2.6" stroke-linecap="round"/></svg></span></summary><p class="ans">Of course. Kids' cuts are $30 for under 12s, and weekday mornings are the quietest time if they get nervous.</p></details><details><summary>How can I pay?<span class="pl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#5A1F33" stroke-width="2.6" stroke-linecap="round"/></svg></span></summary><p class="ans">Card, cash, or Apple Pay and Google Pay. You pay in the salon after your appointment, never online.</p></details></div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec" style="background:#FFFFFF;padding:104px 0">
+      <div class="wrap visit">
+        <div>
+          <h2 class="serif h2" style="font-size:54px;line-height:1.05;margin-bottom:18px">Come and visit</h2>
+          <p style="margin-bottom:6px;font-weight:600">Shop 3, 18 Bloom Street, Sydney NSW</p>
+          <p style="margin-bottom:28px;color:#6B4A57">Two minutes from the station, with free street parking after 10 am. Call us on <a href="tel:+61255504821">(02) 5550 4821</a>.</p>
+          <div class="hrs"><div><span>Monday</span><span style="font-weight:600">Closed</span></div><div><span>Tuesday</span><span style="font-weight:600">9 am to 5:30 pm</span></div><div><span>Wednesday</span><span style="font-weight:600">9 am to 5:30 pm</span></div><div><span>Thursday</span><span style="font-weight:600">9 am to 8 pm</span></div><div><span>Friday</span><span style="font-weight:600">9 am to 6 pm</span></div><div><span>Saturday</span><span style="font-weight:600">8 am to 4 pm</span></div><div><span>Sunday</span><span style="font-weight:600">Closed</span></div></div>
+        </div>
+        <div style="border-radius:28px;overflow:hidden;background:#F7EFEA;position:relative">
+          <svg viewBox="0 0 600 460" width="100%" style="display:block" role="img" aria-label="Map showing the salon on Bloom Street, near the station">
+            <rect width="600" height="460" fill="#F7EFEA"/>
+            <path d="M0 330C140 300 260 360 600 290V460H0z" fill="#E4EFE6"/>
+            <g stroke="#FFFFFF" stroke-width="22" fill="none" stroke-linecap="round"><path d="M-10 180H610"/><path d="M230 -10V470"/><path d="M420 -10L500 470"/></g>
+            <g stroke="#FFFFFF" stroke-width="10" fill="none"><path d="M-10 70H610"/><path d="M90 -10V470"/><path d="M-10 400L610 360"/></g>
+            <text x="110" y="171" font-family="Figtree" font-size="15" font-weight="600" fill="#6B4A57">Bloom Street</text>
+            <rect x="440" y="90" width="110" height="46" rx="12" fill="#FFFFFF"/><text x="458" y="119" font-family="Figtree" font-size="15" font-weight="600" fill="#2E1A22">Station</text>
+            <path d="M300 182c0-34 52-34 52 0 0 26-26 48-26 48s-26-22-26-48z" fill="#B83D62" transform="translate(-26 -58)"/>
+            <circle cx="300" cy="124" r="9" fill="#FFFFFF"/>
+          </svg>
+          <a class="btn btn-plum" href="#visit" style="position:absolute;right:20px;bottom:20px">Get directions</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer on-dark">
-    <div class="wrap footer-inner">
-      <div class="footer-brand">
-        <img src="../../assets/brand/codehaven-logo-white.svg" alt="CodeHaven" width="148" height="28">
-        <p>Custom websites for Sydney's local businesses.</p>
+  <footer style="background:#5A1F33;color:#FFFFFF;padding:72px 0 40px;flex:1 0 auto">
+    <div class="wrap">
+      <div class="ft" style="margin-bottom:48px">
+        <div><p class="serif" style="font-size:32px;margin-bottom:10px">Bloom Street Hair</p><p style="color:#EBC9D3;max-width:340px">Cuts, colour and styling for the whole family, since 2015.</p></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><p style="font-weight:600">Find us</p><p style="color:#EBC9D3">Shop 3, 18 Bloom Street, Sydney NSW</p><a href="tel:+61255504821" style="color:#FFFFFF">(02) 5550 4821</a></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><p style="font-weight:600">Follow along</p><a href="#top" style="color:#FFFFFF">Instagram</a><a href="#top" style="color:#FFFFFF">Facebook</a></div>
       </div>
-      <address class="footer-col">
-        <a href="mailto:hello@codehaven.com.au">hello@codehaven.com.au</a>
-        <a href="tel:+61401431306">0401 431 306</a>
-        <span>Weekdays after 4 pm and Saturdays</span>
-      </address>
-      <nav aria-label="Footer">
-        <ul class="footer-col">
-          <li><a href="../../index.html#work">Our work</a></li>
-          <li><a href="../../index.html#pricing">Pricing</a></li>
-          <li><a href="../../index.html#faq">FAQ</a></li>
-          <li><a href="../../salon-websites.html">Salon websites</a></li>
-          <li><a href="../../web-design-northern-beaches.html">Northern Beaches web design</a></li>
-          <li><a href="../../contact.html">Contact</a></li>
-          <li><a href="../../privacy.html">Privacy policy</a></li>
-        </ul>
-      </nav>
-      <p class="footer-note">ABN 29 891 515 369. Based in Forestville, on Sydney's Northern Beaches.</p>
+      <p style="border-top:1px solid #7A3A50;padding-top:24px;font-size:14px;color:#EBC9D3">Demo site designed and built by CodeHaven. Bloom Street Hair is a made-up salon.</p>
     </div>
   </footer>
+</div>
 </body>
 </html>
